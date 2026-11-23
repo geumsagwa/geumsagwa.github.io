@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-11-23T20:39+09:00`** — **세션 마무리 — 2026-11-23 카드뉴스 발행 복구: 06:48 자동 실행이 브리핑 원고 생성(06:49) 후 중단된 것을 확인, 링크 25건 HTTP 200·제목 일치 검수 후 오분류(경제 '띠별 운세', AI/IT 아동기사·배민·GLP-1) 정정하고 ZDNet AI칩·바이브코딩 기사 2건으로 보충, 카드뉴스 생성·푸시(homepage 6c61f7e)·라이브 HTTP 200 확인. 403 링크 3건(byline 2·arstechnica 1) 제외.**
+  - [자동수집 · Git] 마지막 세션(2026-11-21T12:09+09:00) 이후:
+    · homepage master: HEAD 6c61f7e / origin 6c61f7e ·작업트리 변경 5 :: 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23) / 3dd63e5 진행 기록: 인계 갱신 (update-handover auto) / 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21)
+    · llm-wiki master: HEAD f6565243 / origin f6565243 ·작업트리 변경 1 :: (커밋 없음)
+    · harness  main: HEAD bb2be11 / origin bb2be11 :: bb2be11 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - 상세(자동): 콘텐츠 커밋 없음 — 인계 갱신만 수행 (session-closeout)
+
 - 시각(ISO): **`2026-11-21T12:09+09:00`** — **세션 마무리 — 오늘자 카드뉴스 발행 확인(콘텐츠 작업 없음)**: 인계 문서(HANDOVER·progress·handover-RULES)를 읽고 브리핑 자동 발행을 확인했다. 오늘자 발행은 06:41 시작 → 06:45 브리핑·카드뉴스 생성 → 06:45:37 push(`0c52cbc`) → **06:46:48 HTTP 200** · exit 0으로 이미 완료되어 있었다(제가 재실행했을 때는 15분 락으로 스킵). 로그 `F:\backup\briefing-2026-11-21.log`. 코드·원고 변경 0건 — 다음 작업은 인계 그대로이다.
   - [자동수집 · Git] 마지막 세션(2026-11-18T09:35+09:00) 이후:
     · homepage master: HEAD 0c52cbc / origin 0c52cbc ·작업트리 변경 5 :: 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21) / dc87a14 docs(handover): 인계 정정 — 각주 재편 완료·49화 네이서 초상 항목 삭제 / c0b86cc 자동: 카드뉴스 갱신 (2026-11-18)
