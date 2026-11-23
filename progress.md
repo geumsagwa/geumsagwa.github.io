@@ -8,9 +8,9 @@
 
 - 시각(ISO): **`2026-11-23T20:39+09:00`** — **세션 마무리 — 2026-11-23 카드뉴스 발행 복구: 06:48 자동 실행이 브리핑 원고 생성(06:49) 후 중단된 것을 확인, 링크 25건 HTTP 200·제목 일치 검수 후 오분류(경제 '띠별 운세', AI/IT 아동기사·배민·GLP-1) 정정하고 ZDNet AI칩·바이브코딩 기사 2건으로 보충, 카드뉴스 생성·푸시(homepage 6c61f7e)·라이브 HTTP 200 확인. 403 링크 3건(byline 2·arstechnica 1) 제외.**
   - [자동수집 · Git] 마지막 세션(2026-11-21T12:09+09:00) 이후:
-    · homepage master: HEAD 0b55ba4 / origin 0b55ba4 ·작업트리 변경 5 :: 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23) / 3dd63e5 진행 기록: 인계 갱신 (update-handover auto) / 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21)
+    · homepage master: HEAD 76633be / origin 76633be ·작업트리 변경 5 :: 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23) / 3dd63e5 진행 기록: 인계 갱신 (update-handover auto) / 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21)
     · llm-wiki master: HEAD f6565243 / origin f6565243 ·작업트리 변경 1 :: (커밋 없음)
-    · harness  main: HEAD 90ec44a / origin 90ec44a :: bb2be11 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · harness  main: HEAD c490527 / origin c490527 :: bb2be11 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - 상세(자동): 콘텐츠 커밋 homepage@6c61f7e (자동: 카드뉴스 갱신 2026-11-23) · 인계 갱신 0b55ba4·90ec44a
 
