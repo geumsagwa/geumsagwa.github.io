@@ -8,11 +8,11 @@
 
 - 시각(ISO): **`2026-11-23T20:39+09:00`** — **세션 마무리 — 2026-11-23 카드뉴스 발행 복구: 06:48 자동 실행이 브리핑 원고 생성(06:49) 후 중단된 것을 확인, 링크 25건 HTTP 200·제목 일치 검수 후 오분류(경제 '띠별 운세', AI/IT 아동기사·배민·GLP-1) 정정하고 ZDNet AI칩·바이브코딩 기사 2건으로 보충, 카드뉴스 생성·푸시(homepage 6c61f7e)·라이브 HTTP 200 확인. 403 링크 3건(byline 2·arstechnica 1) 제외.**
   - [자동수집 · Git] 마지막 세션(2026-11-21T12:09+09:00) 이후:
-    · homepage master: HEAD 6c61f7e / origin 6c61f7e ·작업트리 변경 5 :: 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23) / 3dd63e5 진행 기록: 인계 갱신 (update-handover auto) / 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21)
+    · homepage master: HEAD 0b55ba4 / origin 0b55ba4 ·작업트리 변경 5 :: 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23) / 3dd63e5 진행 기록: 인계 갱신 (update-handover auto) / 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21)
     · llm-wiki master: HEAD f6565243 / origin f6565243 ·작업트리 변경 1 :: (커밋 없음)
-    · harness  main: HEAD bb2be11 / origin bb2be11 :: bb2be11 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · harness  main: HEAD 90ec44a / origin 90ec44a :: bb2be11 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - 상세(자동): 콘텐츠 커밋 없음 — 인계 갱신만 수행 (session-closeout)
+  - 상세(자동): 콘텐츠 커밋 homepage@6c61f7e (자동: 카드뉴스 갱신 2026-11-23) · 인계 갱신 0b55ba4·90ec44a
 
 - 시각(ISO): **`2026-11-21T12:09+09:00`** — **세션 마무리 — 오늘자 카드뉴스 발행 확인(콘텐츠 작업 없음)**: 인계 문서(HANDOVER·progress·handover-RULES)를 읽고 브리핑 자동 발행을 확인했다. 오늘자 발행은 06:41 시작 → 06:45 브리핑·카드뉴스 생성 → 06:45:37 push(`0c52cbc`) → **06:46:48 HTTP 200** · exit 0으로 이미 완료되어 있었다(제가 재실행했을 때는 15분 락으로 스킵). 로그 `F:\backup\briefing-2026-11-21.log`. 코드·원고 변경 0건 — 다음 작업은 인계 그대로이다.
   - [자동수집 · Git] 마지막 세션(2026-11-18T09:35+09:00) 이후:
@@ -32,7 +32,7 @@
     · llm-wiki master: HEAD 2297fcaa / origin 2297fcaa ·작업트리 변경 1 :: 2297fcaa HANDOVER 갱신 — 143차 철학사 15~17화 발행 반영 / b663d1c3 2권 17화 — 도해 세로 중앙 기준 통일(캔버스 448) / b15b8bd6 2권 17화 — 발행 기록(id=74) 추가 / 31496d30 2권 17화 — 전체 재검증: 문장·도판 수정 / 43882873 2권 15화 — 수사학 설명 보강 / ceee578d 2권 16화 — 발행 기록(id=73) 추가 / 4b5c8642 2권 16화 — 전체 재검증: 문장·도판 수정 / dc6d309c 2권 15화 — 발행 기록(id=72) 추가 / 78285cd5 2권 15화 — 전체 재검증: 문장·도판 수정 / 32d87e85 2권 15화 — 앞 화 지칭에 에피쿠로스(정원) 학파 명시 / 9ebadc08 HANDOVE
     · harness  main: HEAD c9b0451 / origin c9b0451 :: c9b0451 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e1b4e68 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 0d798f7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 4a317eb docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 64a6cc5 docs(desktop-handoff): 인계 요약 62~80화 19편으로 정정 / 90976a3 docs(desktop-handoff): 인계 차수 표기 정정 (135차→141차)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - 상세(자동): 콘텐츠 커밋 없음 — 인계 갱신만 수행 (session-closeout)
+  - 상세(자동): 콘텐츠 커밋 homepage@6c61f7e (자동: 카드뉴스 갱신 2026-11-23) · 인계 갱신 0b55ba4·90ec44a
 
 - 시각(ISO): **`2026-11-08T20:14+09:00`** — **✅ (2026-11-08 · 143차) — 철학사 15~17화 전체 재검증·발행 + 11~17화 카드 이미지 개별 적용**: 15화(그림5 파르네세 캐스트 교체·수사학 문장), 16화(1,700년 통일·도해 3종 §8.4 수정), 17화(도해 세로 중앙 448 통일·'신에 대한 사랑' 통일)를 게이트 22/22·DAV 0 BAD로 재검증해 홈페이지에 발행(ids 72·73·74, HTTP 200). 11~17화 카드가 같은 Unsplash 이미지를 재사용하던 문제를 각 화 대표 도판 카드로 교체. F:\wiki HANDOVER 142차 동기.
   - [자동수집 · Git] 마지막 세션(2026-11-08T10:49+09:00) 이후:
