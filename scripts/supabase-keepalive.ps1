@@ -47,8 +47,13 @@ try {
         Write-KeepaliveLog "FAIL — 네트워크 오류: $($_.Exception.Message)"
         exit 2
     }
-    # 401/403 등 인증 차단: 활동으로 인정되지 않으므로 성공으로 보지 않는다(2026-08~11 401 방치 사고)
-    Write-Warning "[supabase-keepalive] FAIL — HTTP $sc (인증 실패: 키 불일치 가능)"
-    Write-KeepaliveLog "FAIL — HTTP $sc (인증 실패, 활동 미인정)"
+    # 401/403은 인증 차단, 그 외(521/404 등)는 서버 오류로 구분해 기록한다
+    if ($sc -in 401,403) {
+        Write-Warning "[supabase-keepalive] FAIL — HTTP $sc (인증 실패: 키 불일치 가능)"
+        Write-KeepaliveLog "FAIL — HTTP $sc (인증 실패, 활동 미인정)"
+    } else {
+        Write-Warning "[supabase-keepalive] FAIL — HTTP $sc (서버 오류/응답 이상)"
+        Write-KeepaliveLog "FAIL — HTTP $sc (서버 오류/응답 이상, 활동 미인정)"
+    }
     exit 1
 }
