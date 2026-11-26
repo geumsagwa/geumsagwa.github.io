@@ -148,6 +148,13 @@ const SERIES_MAP = {
         excerpt: "524년, 사형을 기다리던 감옥에서 보에티우스는 『철학의 위안』을 썼다. 행운의 수레바퀴, 참된 행복, 악의 문제, 섭리와 운명, 그리고 신의 예지 앞에서도 사람의 자유는 어떻게 남는가 — 그는 앞 천 년의 그리스 철학과 뒤 천 년의 중세 사상을 잇는 다리를 놓았다. 성경 다음으로 가장 널리 필사된 책을 남긴 사람, '고대의 마지막, 중세의 첫빛'의 생애를 따라간다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-18-boethius.jpg",
       },
+      19: {
+        dir: "F:/wiki/manuscripts/philosophy/volume2",
+        file: "2권_19화_01_초기-스콜라-철학-안셀무스와-아벨라르두스.md",
+        title: "제19화 초기 스콜라 철학 — 안셀무스와 아벨라르두스",
+        excerpt: "1050년 무렵 노르망디 베크 수도원의 교실에서 다시 불붙은 물음 — 사람이라는 말은 실제로 있는가. 믿음의 안쪽에서 이성을 꺼내 쓴 수도사 안셀무스와, 물음을 앞세워 권위에까지 따져 물은 방랑하는 선생 아벨라르두스. 신 존재 증명과 잃어버린 섬, 만족설과 보편 논쟁의 세 갈래, 엘로이즈와의 사랑, 『시크 에트 논』과 의도 중심 윤리 — 두 갈래 길이 대학의 문에서 만나기까지를 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-19-anselm.jpg",
+      },
     },
   },
   psychology: {
