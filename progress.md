@@ -6,6 +6,16 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-11-26T22:32+09:00`** — **세션 마무리 — 철학사 18화 재검증·발행(id=75) + Supabase keepalive 점검·복구**: ① 18화 패치 — 「성경 다음」 서술을 중세 필사 전통으로 한정(각주 17에 사본 약 400점·1500년 이전 라틴어 인쇄본 60종 초과 근거 추가), 본문 의문문 21문장 + `~는가 하는 물음` 2곳 + 소제목 3곳 + 논증 제목 2곳 물음표 통일, 그림 2 캡션 `비올라라는`, §7 중복 3문장 삭제, §9 조건부 필연 설명 3문장 추가. ② 검증 — 게이트 **23/23 PASS** · E-basis **16,600**(14p 밴드 16,520~17,080) · DAV **45 OK/0 BAD** · 도해 2종 PASS · word-12 0/0. ③ 발행 — essays **id=75** · HTTP 200 · 이미지 인라인 6/6 · 카드 `philosophy-18-boethius.jpg` 200 · 시리즈 18화 반영. ④ keepalive — 11-25 DNS 실패(무료 플랜 일시정지) 확인, 무진님 Resume 후 206 복구, 오류 분류(401·403만 인증 실패) 수정(`6af32e2`)·작업 `StartWhenAvailable=True`. ⑤ 카드뉴스 2026-11-26 자동 발행(`eadf13d`). ⑥ git — llm-wiki `2e0075ce` · homepage `2748c1a`. **다음 = 철학사 19화 수정·발행(지시 대기), 다른 화 물음표 통일 범위 결정.**
+  - [자동수집 · Git] 마지막 세션(2026-11-23T20:39+09:00) 이후:
+    · homepage master: HEAD 2748c1a / origin 2748c1a ·작업트리 변경 5 :: 2748c1a feat(publish): 철학사 18화 발행 항목·카드 이미지 추가 / 6af32e2 fix(keepalive): 오류 분류 수정 — 401·403만 인증 실패, 그 외는 서버 오류로 기록 / eadf13d 자동: 카드뉴스 갱신 (2026-11-26) / e7af2d2 진행 기록: 인계 Git 팁 최종 반영 / 76633be 진행 기록: 인계 Git 팁 정정 (최종 HEAD) / 0b55ba4 진행 기록: 인계 갱신 (update-handover auto) / 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23)
+    · llm-wiki master: HEAD 2e0075ce / origin 2e0075ce ·작업트리 변경 1 :: 2e0075ce 2권 18화 — 발행 기록(id=75) 추가 / 349f7232 2권 18화 — 전체 재검증: 사실·문장부호·문장 수정, 발행 준비
+    · harness  main: HEAD 691a164 / origin 691a164 :: 691a164 docs(desktop-handoff): 인계 Git 팁 최종 반영 / c490527 docs(desktop-handoff): 인계 Git 팁 정정 — 최종 HEAD 반영 / 90ec44a docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [이번 세션] 18화 검증·발행: 게이트 23/23, E-basis 16,600, DAV 45/45, 도해 2종 PASS. 발행 id=75, 이미지 6/6 인라인, 카드 200.
+  - [확정 상태] 철학사 발행 = 1~18화(ids 12~75). 18화 카드 `Images/cards/philosophy-18-boethius.jpg` 추가. 18화 02에 재검증·발행 기록.
+  - [다음 작업] ① 철학사 19화 수정·발행(지시 대기) ② 16·17·19화 등 다른 화의 소제목·논증 제목 물음표 통일 범위 결정 ③ 수학사 1-3 바빌로니아 착수 대기.
+
 - 시각(ISO): **`2026-11-23T20:39+09:00`** — **세션 마무리 — 2026-11-23 카드뉴스 발행 복구: 06:48 자동 실행이 브리핑 원고 생성(06:49) 후 중단된 것을 확인, 링크 25건 HTTP 200·제목 일치 검수 후 오분류(경제 '띠별 운세', AI/IT 아동기사·배민·GLP-1) 정정하고 ZDNet AI칩·바이브코딩 기사 2건으로 보충, 카드뉴스 생성·푸시(homepage 6c61f7e)·라이브 HTTP 200 확인. 403 링크 3건(byline 2·arstechnica 1) 제외.**
   - [자동수집 · Git] 마지막 세션(2026-11-21T12:09+09:00) 이후:
     · homepage master: HEAD 76633be / origin 76633be ·작업트리 변경 5 :: 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23) / 3dd63e5 진행 기록: 인계 갱신 (update-handover auto) / 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21)
@@ -87,14 +97,6 @@
     · harness  main: HEAD 4f306a5 / origin 4f306a5 :: 4f306a5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9937ff7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a7159b0 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-11-07T14:07+09:00`** — ****✅ (2026-11-07 · 139차) — 철학사 4권 44~52화·5권 53화 검토·교정 9편 + ChatGPT 제2 감수 도구**: ① 범위 — 44 헤겔① · 45 헤겔② · 46 쇼펜하우어 · 47 키르케고르 · 48 마르크스 · 49 공리주의 · 50 실증주의·진화론 · 51 니체① · 52 니체② · 53 프래그머티즘. ② 교정 — 시간축 재배치 · 절 간 중복 통합 · 본문 한자·각주 순서 정리 · 흥미유발 예시 보강. ③ 검증 — 전편 게이트 23/23 PASS · DAV BAD 0 · 문장 중복 0 · 한자 0 · E-basis 밴드 내(47 21,319 · 48 25,974 · 49 21,278 · 50 16,560 · 51 23,621 · 52 25,975 · 53 21,261). ④ 도해 — 21종을 제목 50/라벨 38/보조 30px로 재제작, 하단 요약 삭제, verify PASS. ⑤ 검토서 — volume4 44~52화·volume5 53화 신규. ⑥ ChatGPT 제2 감수 — scripts/second_review.py(packet/parse/review) · scripts/set-openai-key.ps1 추가, 53화 §2·§3·§7 dry-run PASS. ⑦ 보안 — GitHub Models는 'OK'만 반환, 자격 증명 일괄 탐색·실행정책 우회는 차단되어 중단. **다음 = OPENAI_API_KEY를 GUI 환경 변수로 1회 저장·Claude Code 재시작 → 53화 §2·§3·§7 실호출 시험 → 54화 §1·§6·§11 시범, 각 화 P1~P5 무진님 검수.****
-  - [자동수집 · Git] 마지막 세션(2026-11-07T09:59+09:00) 이후:
-    · homepage master: HEAD fa2989a / origin fa2989a ·작업트리 변경 5 :: fa2989a 진행 기록: 인계 갱신 (update-handover auto) / 51d18bf 진행 기록: 인계 갱신 (update-handover auto) / 6cd067a 자동: 카드뉴스 갱신 (2026-11-07)
-    · llm-wiki master: HEAD 22790417 / origin 22790417 ·작업트리 변경 1 :: 22790417 chore(scripts): ChatGPT 제2 감수 패킷·검증·OpenAI 호출 도구 추가 / 09743942 5권 53화 프래그머티즘 검토·교정 — 반복 문단 통합, 도해 하단 요약 삭제 / dc701c10 4권 52화 니체② 검토·교정 — 1888년·엘리자베트 서술 중복 통합, 도해 재제작 / 7095b90b 4권 51화 니체① 검토·교정 — 시간축 정리, 반복 문단 축약, 도해 재제작 / 0cb231bb 4권 50화 실증주의와 진화론의 도전 검토·교정 — 시간축 정리, 도해 재제작 / 659a1241 4권 49화 공리주의와 자유의 경계 검토·교정 — 시간축 재배치, 각주 순서, 도해 재제작 / a673dd02 4권 48화 마르크스 검토·교정 — 시간축 재구성, 중복 통합, 도해 재제작
-    · harness  main: HEAD 9937ff7 / origin 9937ff7 :: 9937ff7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a7159b0 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - 상세(자동): 콘텐츠 커밋 llm-wiki@22790417 (chore(scripts): ChatGPT 제2 감수 패킷·검증·OpenAI 호출 도구 추가)
 
 ## 확정·상태 변경
 - **수학사 1권 착수** — 1-1 「왜 수학인가」 완성·도판 7종 승인·**발행 대기**(E-basis 18,954 · 게이트 23/23 · DAV 32/32). 1-2 「기록의 발명 — 토큰에서 문자로」 완성·도판 7종 승인·**발행 대기**(18,893 · 23/23 · 31/31). 목차 v3 적용.
