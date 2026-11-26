@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-11-27T06:47+09:00`** — **세션 — 인계 동기 갱신(HANDOVER 143차 → 2026-11-26 상태) + 5미러 동기**: `F:\wiki\HANDOVER.md`를 143차(11-08)에서 멈춘 상태에서 최신으로 갱신했다 — TL;DR에 18화 재검증·발행(id=75 · 게이트 23/23 · E-basis 16,600 · DAV 45/45)과 11-17 keepalive 복구 항목 추가, 현재 상태를 「18화까지 발행·19~80화 미발행」으로 정정, 다음 세션 우선순위를 19화로 갱신, 갱신 노트 2건(11-17·11-26) 추가. llm-wiki `ab3fcf4f` 커밋·푸시. 코드·원고 변경 0건 — 다음 작업은 인계 그대로(철학사 19화 지시 대기).
+  - [자동수집 · Git] 마지막 세션(2026-11-26T22:32+09:00) 이후:
+    · homepage master: HEAD d5c250f / origin d5c250f ·작업트리 변경 5 :: d5c250f 자동: 카드뉴스 갱신 (2026-11-27) / d19ccc9 진행 기록: 인계 갱신 (update-handover auto) / 2748c1a feat(publish): 철학사 18화 발행 항목·카드 이미지 추가 / 6af32e2 fix(keepalive): 오류 분류 수정 — 401·403만 인증 실패, 그 외는 서버 오류로 기록 / eadf13d 자동: 카드뉴스 갱신 (2026-11-26)
+    · llm-wiki master: HEAD ab3fcf4f / origin ab3fcf4f ·작업트리 변경 1 :: ab3fcf4f docs(HANDOVER): 2026-11-17 keepalive·11-26 철학사 18화 발행 반영 / 2e0075ce 2권 18화 — 발행 기록(id=75) 추가 / 349f7232 2권 18화 — 전체 재검증: 사실·문장부호·문장 수정, 발행 준비
+    · harness  main: HEAD 0bdd8dd / origin 0bdd8dd :: 0bdd8dd docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-11-26T22:32+09:00`** — **세션 마무리 — 철학사 18화 재검증·발행(id=75) + Supabase keepalive 점검·복구**: ① 18화 패치 — 「성경 다음」 서술을 중세 필사 전통으로 한정(각주 17에 사본 약 400점·1500년 이전 라틴어 인쇄본 60종 초과 근거 추가), 본문 의문문 21문장 + `~는가 하는 물음` 2곳 + 소제목 3곳 + 논증 제목 2곳 물음표 통일, 그림 2 캡션 `비올라라는`, §7 중복 3문장 삭제, §9 조건부 필연 설명 3문장 추가. ② 검증 — 게이트 **23/23 PASS** · E-basis **16,600**(14p 밴드 16,520~17,080) · DAV **45 OK/0 BAD** · 도해 2종 PASS · word-12 0/0. ③ 발행 — essays **id=75** · HTTP 200 · 이미지 인라인 6/6 · 카드 `philosophy-18-boethius.jpg` 200 · 시리즈 18화 반영. ④ keepalive — 11-25 DNS 실패(무료 플랜 일시정지) 확인, 무진님 Resume 후 206 복구, 오류 분류(401·403만 인증 실패) 수정(`6af32e2`)·작업 `StartWhenAvailable=True`. ⑤ 카드뉴스 2026-11-26 자동 발행(`eadf13d`). ⑥ git — llm-wiki `2e0075ce` · homepage `2748c1a`. **다음 = 철학사 19화 수정·발행(지시 대기), 다른 화 물음표 통일 범위 결정.**
   - [자동수집 · Git] 마지막 세션(2026-11-23T20:39+09:00) 이후:
     · homepage master: HEAD 2748c1a / origin 2748c1a ·작업트리 변경 5 :: 2748c1a feat(publish): 철학사 18화 발행 항목·카드 이미지 추가 / 6af32e2 fix(keepalive): 오류 분류 수정 — 401·403만 인증 실패, 그 외는 서버 오류로 기록 / eadf13d 자동: 카드뉴스 갱신 (2026-11-26) / e7af2d2 진행 기록: 인계 Git 팁 최종 반영 / 76633be 진행 기록: 인계 Git 팁 정정 (최종 HEAD) / 0b55ba4 진행 기록: 인계 갱신 (update-handover auto) / 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23)
@@ -87,14 +95,6 @@
     · homepage master: HEAD 3b85016 / origin 3b85016 ·작업트리 변경 5 :: 3b85016 진행 기록: 인계 갱신 (update-handover auto) / 5bacee6 진행 기록: 인계 갱신 (update-handover auto) / fa2989a 진행 기록: 인계 갱신 (update-handover auto) / 51d18bf 진행 기록: 인계 갱신 (update-handover auto) / 6cd067a 자동: 카드뉴스 갱신 (2026-11-07)
     · llm-wiki master: HEAD 744baec9 / origin 744baec9 ·작업트리 변경 1 :: 744baec9 검토진행표 80화 완료 기록 — E-basis 21,331 · e6137a45 · 63~80화 전량 완료 / e6137a45 80화 철학은 끝났는가 검토·교정 — 12개 절 재배열·중복 12건 통합 / eae4ef22 검토진행표 79화 완료 기록 — E-basis 19,001 · c48f18c5 / c48f18c5 79화 오늘의 철학 검토·교정 — 12개 절 재배열·중복 15건 통합 / eb5b606a 검토진행표 78화 완료 기록 — E-basis 21,294 · f7be448d / f7be448d 78화 페미니즘·포스트콜로니얼 검토·교정 — 12개 절 재배열·중복 10건 통합 / efc3c6dc 검토진행표 77화 완료 기록 — E-basis 19,070 · 76263eee / 76263ee
     · harness  main: HEAD 5495472 / origin 5495472 :: 5495472 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 4f306a5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9937ff7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a7159b0 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-11-07T15:29+09:00`** — **✅ (2026-11-07 · 140차) — 53화 제2 감수 11건 반영 + ChatGPT 웹·Aside 반자동 파이프라인 확립**: ① **제2 감수** — 53화 §2·§3·§7 패킷 3종 생성 → ChatGPT 웹 응답 3건 판정 **29건**(확인 후보 16 · 사실 확인 필요 13 · 인용 불일치 0) → 원고·각주·조사 캐시 대조 후 **권장 11건 반영**(실험실→아버지에게 배움, 존스홉킨스 1879~1884·재임용 탈락 명시, 구조주의→기호학·언어철학, 아버지 그늘·안정된 자리 중복 정리, 의심·진리 정의 정밀화, 공동체·경험 조화 중복 통합). ② **검증** — 게이트 **23/23 PASS** · E-basis **21,263**(밴드 21,240~21,960) · DAV **54 OK/0 BAD** · 커밋 `1c1f68ec`. ③ **API 경로** — OpenAI 실호출은 **HTTP 429 크레딧 0**(키 인증은 통과), GitHub Models는 모든 경로가 `200 text/plain OK`로 대체되어 사용 불가. ④ **웹 반자동** — `second_review.py packet/parse` + `normalize_review_response.py`로 표 복원·삼분류 확립. ⑤ **Aside** — CLI `1.26.1107.24`·앱 `1.0.1022.1` 설치(서명 검증), Chrome 백그라운드 10개 종료 후 가져오기, 파일럿 성공(§2 자동 전송 10행·인용 일치 10/10), MCP 사용자 범위 등록(Connected). ⑥ **git** — llm-wiki `25cb379f`→`7ef65615`. **다음 = Claude Code 재시작 후 aside MCP 도구 확인 → 54화 §1·§6·§11 자동화, 각 화 P1~P5 무진님 검수.**
-  - [자동수집 · Git] 마지막 세션(2026-11-07T14:07+09:00) 이후:
-    · homepage master: HEAD 5bacee6 / origin 5bacee6 ·작업트리 변경 5 :: 5bacee6 진행 기록: 인계 갱신 (update-handover auto) / fa2989a 진행 기록: 인계 갱신 (update-handover auto) / 51d18bf 진행 기록: 인계 갱신 (update-handover auto) / 6cd067a 자동: 카드뉴스 갱신 (2026-11-07)
-    · llm-wiki master: HEAD 7ef65615 / origin 7ef65615 ·작업트리 변경 1 :: 7ef65615 5권 53화 — §2 패킷 작업 사본 추적 / 37957934 5권 53화 — Aside 자동화 파일럿 결과 / 1c1f68ec 5권 53화 — 제2 감수 11건 반영 + ChatGPT 웹 반자동 도구 / 25cb379f HANDOVER 갱신 — 137~139차 반영 / 22790417 chore(scripts): ChatGPT 제2 감수 패킷·검증·OpenAI 호출 도구 추가 / 09743942 5권 53화 프래그머티즘 검토·교정 — 반복 문단 통합, 도해 하단 요약 삭제 / dc701c10 4권 52화 니체② 검토·교정 — 1888년·엘리자베트 서술 중복 통합, 도해 재제작 / 7095b90b 4권 51화 니체① 검토·교정 — 시간축 정리, 반복 문단 축약, 도해 재제작 / 0cb231b
-    · harness  main: HEAD 4f306a5 / origin 4f306a5 :: 4f306a5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9937ff7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a7159b0 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
