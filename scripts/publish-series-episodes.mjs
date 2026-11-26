@@ -141,6 +141,13 @@ const SERIES_MAP = {
         excerpt: "430년, 반달족이 히포를 포위한 가운데 한 늙은 주교가 시편을 읽고 있었다. 아우구스티누스는 방황과 회심, 어머니와 아들의 죽음을 지나며 '마음은 왜 쉬지 못하는가'를 평생 물었다. 『고백록』에서 자기 마음을 낱낱이 드러내고, 『신국론』에서 두 도시를 그린 사람 — 서양 내면의 세계를 처음 연 철학자의 생애를 따라간다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-17-augustine.jpg",
       },
+      18: {
+        dir: "F:/wiki/manuscripts/philosophy/volume2",
+        file: "2권_18화_01_보에티우스-고대의-마지막-중세의-첫빛.md",
+        title: "제18화 보에티우스 — 고대의 마지막, 중세의 첫빛",
+        excerpt: "524년, 사형을 기다리던 감옥에서 보에티우스는 『철학의 위안』을 썼다. 행운의 수레바퀴, 참된 행복, 악의 문제, 섭리와 운명, 그리고 신의 예지 앞에서도 사람의 자유는 어떻게 남는가 — 그는 앞 천 년의 그리스 철학과 뒤 천 년의 중세 사상을 잇는 다리를 놓았다. 성경 다음으로 가장 널리 필사된 책을 남긴 사람, '고대의 마지막, 중세의 첫빛'의 생애를 따라간다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-18-boethius.jpg",
+      },
     },
   },
   psychology: {
