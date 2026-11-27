@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-11-27T10:11+09:00`** — **세션 — 철학사 19화 지시 반영·전체 재검증·발행(id=76) + 인계 동기**: ① **지시 반영** — 성주간 각주 **[^14] 신설**(부활절 앞 한 주간) + 이후 각주 **15~31 재정렬**(31/31) · 「후회도 없다」→「후회도 남기지 않았다」 · 「아무 소리나」→「아무 소리나(헛된 소리)」 · 「성경 다음으로 가장 널리 읽힌 책」 문장 삭제(반복 상투 표현) · 그림6 텍스트 블록 세로 중앙 정렬(수준별 폰트 50/38/30 확인). ② **검증** — 게이트 **23/23 PASS** · E-basis **21,553** · DAV **73 OK/0 BAD** · 도해 3종 PASS · 그림 1~6 오름차순 · 각주 31. ③ **발행** — essays **id=76** · HTTP 200 · 이미지 인라인 **6/6** · 카드 `philosophy-19-anselm.jpg` **200**. ④ **기록** — 02 검토내용·검토서에 2026-11-27 항목·상태 ✅ 확정·발행 완료. ⑤ **git** — llm-wiki `83dc0115`·`393e2838` · homepage `661ab4d`. ⑥ **HANDOVER** 최신 상태(19화 발행·20~80화 미발행) 반영. **다음 = 철학사 20화 수정·발행(무진님 지시 대기).**
+  - [자동수집 · Git] 마지막 세션(2026-11-27T06:47+09:00) 이후:
+    · homepage master: HEAD 661ab4d / origin 661ab4d ·작업트리 변경 5 :: 661ab4d feat(publish): 철학사 19화 발행 설정·카드 이미지 추가 / 445e29f 진행 기록: 인계 갱신 (update-handover auto) / d5c250f 자동: 카드뉴스 갱신 (2026-11-27)
+    · llm-wiki master: HEAD 393e2838 / origin 393e2838 ·작업트리 변경 1 :: 393e2838 docs(HANDOVER): 2026-11-27 철학사 19화 발행 반영 / 83dc0115 2권 19화 — 지시 반영·전체 재검증·발행(id=76) / ab3fcf4f docs(HANDOVER): 2026-11-17 keepalive·11-26 철학사 18화 발행 반영
+    · harness  main: HEAD 6a6e400 / origin 6a6e400 :: 6a6e400 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-11-27T06:47+09:00`** — **세션 — 인계 동기 갱신(HANDOVER 143차 → 2026-11-26 상태) + 5미러 동기**: `F:\wiki\HANDOVER.md`를 143차(11-08)에서 멈춘 상태에서 최신으로 갱신했다 — TL;DR에 18화 재검증·발행(id=75 · 게이트 23/23 · E-basis 16,600 · DAV 45/45)과 11-17 keepalive 복구 항목 추가, 현재 상태를 「18화까지 발행·19~80화 미발행」으로 정정, 다음 세션 우선순위를 19화로 갱신, 갱신 노트 2건(11-17·11-26) 추가. llm-wiki `ab3fcf4f` 커밋·푸시. 코드·원고 변경 0건 — 다음 작업은 인계 그대로(철학사 19화 지시 대기).
   - [자동수집 · Git] 마지막 세션(2026-11-26T22:32+09:00) 이후:
     · homepage master: HEAD d5c250f / origin d5c250f ·작업트리 변경 5 :: d5c250f 자동: 카드뉴스 갱신 (2026-11-27) / d19ccc9 진행 기록: 인계 갱신 (update-handover auto) / 2748c1a feat(publish): 철학사 18화 발행 항목·카드 이미지 추가 / 6af32e2 fix(keepalive): 오류 분류 수정 — 401·403만 인증 실패, 그 외는 서버 오류로 기록 / eadf13d 자동: 카드뉴스 갱신 (2026-11-26)
@@ -87,14 +95,6 @@
     · homepage master: HEAD b0349a4 / origin b0349a4 ·작업트리 변경 5 :: b0349a4 진행 기록: 인계 요약 62~80화 19편으로 정정 / a3a5df7 진행 기록: 인계 차수 표기 정정 (135차→141차) / 356c7d5 진행 기록: 인계 갱신 (update-handover auto) / 3b85016 진행 기록: 인계 갱신 (update-handover auto) / 5bacee6 진행 기록: 인계 갱신 (update-handover auto) / fa2989a 진행 기록: 인계 갱신 (update-handover auto) / 51d18bf 진행 기록: 인계 갱신 (update-handover auto) / 6cd067a 자동: 카드뉴스 갱신 (2026-11-07)
     · llm-wiki master: HEAD 27d40d98 / origin 27d40d98 ·작업트리 변경 1 :: 27d40d98 검토진행표 75화 완료 기록 — E-basis 14,509 · d638dab3 (46~75화 전량 완료) / d638dab3 심리학사 75화 — 재검토: 지시어·중복·각주 불일치 교정, 끝맺음 정리 / 794867ff 검토진행표 74화 완료 기록 — E-basis 16,213 · 83d4e41b / 83d4e41b 심리학사 74화 — 재검토: 5절 시간축 재배치, 3·4·8절 중복 정리 / 6882a673 검토진행표 73화 완료 기록 — E-basis 14,431 · 682bf643 / 682bf643 심리학사 73화 — 재검토: 볼비 서술 교정, 3·9·10절 문단 재배치·중복 정리 / bf09120a 검토진행표 72화 완료 기록 — E-basis 16,212 · c01553de / c01
     · harness  main: HEAD 64a6cc5 / origin 64a6cc5 :: 64a6cc5 docs(desktop-handoff): 인계 요약 62~80화 19편으로 정정 / 90976a3 docs(desktop-handoff): 인계 차수 표기 정정 (135차→141차) / 53c8738 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 5495472 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 4f306a5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9937ff7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a7159b0 docs(desktop-handoff
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-11-07T23:50+09:00`** — **✅ (2026-11-07 · 141차) — 철학사 6권 76~80화 검토·교정 완료**: 무진님 8조건을 매 화 적용해 76 롤스(23,772·`197d9246`)·77 현대 정치철학(19,070·`76263eee`)·78 페미니즘·포스트콜로니얼(21,294·`f7be448d`)·79 오늘의 철학(19,001·`c48f18c5`)·80 철학은 끝났는가(21,331·`e6137a45`)를 교정했다. 각 화 12개 절의 보강 문단을 시간·논증 순서로 재배열하고 중복 7~15건을 통합했으며, 76 샌델 책 제목·77 페티트 연대·78 사이드 사망일·79 마티아스/가드너·80 탈레스/플로티노스 표현을 바로잡았다. 전편 게이트 **23/23**, DAV **0 BAD**, 진행표 갱신 후 push(`744baec9`). **62~80화 19편 전량 ✅ — 다음은 무진님 76~80화 검수와 6권 발행 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-11-07T15:29+09:00) 이후:
-    · homepage master: HEAD 3b85016 / origin 3b85016 ·작업트리 변경 5 :: 3b85016 진행 기록: 인계 갱신 (update-handover auto) / 5bacee6 진행 기록: 인계 갱신 (update-handover auto) / fa2989a 진행 기록: 인계 갱신 (update-handover auto) / 51d18bf 진행 기록: 인계 갱신 (update-handover auto) / 6cd067a 자동: 카드뉴스 갱신 (2026-11-07)
-    · llm-wiki master: HEAD 744baec9 / origin 744baec9 ·작업트리 변경 1 :: 744baec9 검토진행표 80화 완료 기록 — E-basis 21,331 · e6137a45 · 63~80화 전량 완료 / e6137a45 80화 철학은 끝났는가 검토·교정 — 12개 절 재배열·중복 12건 통합 / eae4ef22 검토진행표 79화 완료 기록 — E-basis 19,001 · c48f18c5 / c48f18c5 79화 오늘의 철학 검토·교정 — 12개 절 재배열·중복 15건 통합 / eb5b606a 검토진행표 78화 완료 기록 — E-basis 21,294 · f7be448d / f7be448d 78화 페미니즘·포스트콜로니얼 검토·교정 — 12개 절 재배열·중복 10건 통합 / efc3c6dc 검토진행표 77화 완료 기록 — E-basis 19,070 · 76263eee / 76263ee
-    · harness  main: HEAD 5495472 / origin 5495472 :: 5495472 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 4f306a5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9937ff7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a7159b0 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
