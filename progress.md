@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-04T21:26+09:00`** — **세션 — 세계사 1~4권 원고를 5·6권 형식으로 통일**: ① **화별 파일 105개** — 1권 39 · 2권 34 · 3권 15 · 4권 17, `{권}권_{화}화.md` · H1 `# 제N화 — 제목` · 화별 각주 1~k 정의. ② **편집본** — 제목 em dash 적용, 권별 전역 각주 번호 유지하며 정의를 각 화 뒤로 이동, 4권 제91화의 중복 번호(1,2,3)를 전역 순번으로 정규화. ③ **검증** — 본문 불일치 0, 화별/편집본 각주 마커↔정의 1:1 PASS(47·63·26·89). ④ **git** — llm-wiki `a39f8d3e` push(110파일). ⑤ **도구** — `scripts/split_history_chapters.py` 추가. **다음 = 무진님 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-04T21:06+09:00) 이후:
+    · homepage master: HEAD 6461774 / origin 6461774 ·작업트리 변경 5 :: 6461774 진행 기록: 인계 갱신 (update-handover auto) / 75eb359 진행 기록: 인계 갱신 (update-handover auto) / 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
+    · llm-wiki master: HEAD a39f8d3e / origin a39f8d3e ·작업트리 변경 1 :: a39f8d3e 세계사 1~4권 원고를 5·6권 형식으로 통일 / 85126d10 세계사 1~3권 원고 역추출 — 홈페이지 라이브 EPUB에서 MD 생성 / bfcbedb0 docs(HANDOVER): 2026-12-04 도해 30종 재제작·1~13화 재발행 반영 / 43b41220 철학사 1권 1~11화·2권 12~13화 도해 30종 — 44/32/24 재제작
+    · harness  main: HEAD 0695c9d / origin 0695c9d :: 0695c9d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9129f4e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / fb3c6a2 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-04T21:06+09:00`** — **세션 — 세계사 1~3권 원고 역추출(홈페이지 라이브 EPUB → MD)**: ① **원본** — homepage `epub/history1~3.epub`(라이브 Supabase 객체와 SHA-256 동일 확인). ② **산출** — `volume1/이야기_세계사_1.md`(39화·각주 47) · `volume2/이야기_세계사_2.md`(34화·63) · `volume3/이야기_세계사_3.md`(15화·26). 4~6권과 같은 형식(프런트매터·작가의 말·목차·`## 제N화`·`[^N]` 정의). ③ **검증** — 화수·TOC 일치, 각주 마커↔정의 1:1, 본문 분량 원본 대비 -0.14/-0.18/-0.07%, 원시 HTML·엔티티 0, 줄바꿈 단어 붙임 보정. ④ **예외** — 원본 EPUB에서 위치가 소실된 각주 6건(1권 24·27·28·38화, 2권 64화)은 화 끝에 부착하고 스크립트 경고로 기록. 지도 SVG·캡션은 원고 규격에 따라 제외. ⑤ **도구** — `scripts/epub_to_history_md.py` 추가. ⑥ **git** — llm-wiki `85126d10` push. **다음 = 무진님 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-04T20:42+09:00) 이후:
     · homepage master: HEAD 75eb359 / origin 75eb359 ·작업트리 변경 5 :: 75eb359 진행 기록: 인계 갱신 (update-handover auto) / 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
@@ -83,24 +91,6 @@
     · harness  main: HEAD 0bdd8dd / origin 0bdd8dd :: 0bdd8dd docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-11-26T22:32+09:00`** — **세션 마무리 — 철학사 18화 재검증·발행(id=75) + Supabase keepalive 점검·복구**: ① 18화 패치 — 「성경 다음」 서술을 중세 필사 전통으로 한정(각주 17에 사본 약 400점·1500년 이전 라틴어 인쇄본 60종 초과 근거 추가), 본문 의문문 21문장 + `~는가 하는 물음` 2곳 + 소제목 3곳 + 논증 제목 2곳 물음표 통일, 그림 2 캡션 `비올라라는`, §7 중복 3문장 삭제, §9 조건부 필연 설명 3문장 추가. ② 검증 — 게이트 **23/23 PASS** · E-basis **16,600**(14p 밴드 16,520~17,080) · DAV **45 OK/0 BAD** · 도해 2종 PASS · word-12 0/0. ③ 발행 — essays **id=75** · HTTP 200 · 이미지 인라인 6/6 · 카드 `philosophy-18-boethius.jpg` 200 · 시리즈 18화 반영. ④ keepalive — 11-25 DNS 실패(무료 플랜 일시정지) 확인, 무진님 Resume 후 206 복구, 오류 분류(401·403만 인증 실패) 수정(`6af32e2`)·작업 `StartWhenAvailable=True`. ⑤ 카드뉴스 2026-11-26 자동 발행(`eadf13d`). ⑥ git — llm-wiki `2e0075ce` · homepage `2748c1a`. **다음 = 철학사 19화 수정·발행(지시 대기), 다른 화 물음표 통일 범위 결정.**
-  - [자동수집 · Git] 마지막 세션(2026-11-23T20:39+09:00) 이후:
-    · homepage master: HEAD 2748c1a / origin 2748c1a ·작업트리 변경 5 :: 2748c1a feat(publish): 철학사 18화 발행 항목·카드 이미지 추가 / 6af32e2 fix(keepalive): 오류 분류 수정 — 401·403만 인증 실패, 그 외는 서버 오류로 기록 / eadf13d 자동: 카드뉴스 갱신 (2026-11-26) / e7af2d2 진행 기록: 인계 Git 팁 최종 반영 / 76633be 진행 기록: 인계 Git 팁 정정 (최종 HEAD) / 0b55ba4 진행 기록: 인계 갱신 (update-handover auto) / 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23)
-    · llm-wiki master: HEAD 2e0075ce / origin 2e0075ce ·작업트리 변경 1 :: 2e0075ce 2권 18화 — 발행 기록(id=75) 추가 / 349f7232 2권 18화 — 전체 재검증: 사실·문장부호·문장 수정, 발행 준비
-    · harness  main: HEAD 691a164 / origin 691a164 :: 691a164 docs(desktop-handoff): 인계 Git 팁 최종 반영 / c490527 docs(desktop-handoff): 인계 Git 팁 정정 — 최종 HEAD 반영 / 90ec44a docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [이번 세션] 18화 검증·발행: 게이트 23/23, E-basis 16,600, DAV 45/45, 도해 2종 PASS. 발행 id=75, 이미지 6/6 인라인, 카드 200.
-  - [확정 상태] 철학사 발행 = 1~18화(ids 12~75). 18화 카드 `Images/cards/philosophy-18-boethius.jpg` 추가. 18화 02에 재검증·발행 기록.
-  - [다음 작업] ① 철학사 19화 수정·발행(지시 대기) ② 16·17·19화 등 다른 화의 소제목·논증 제목 물음표 통일 범위 결정 ③ 수학사 1-3 바빌로니아 착수 대기.
-
-- 시각(ISO): **`2026-11-23T20:39+09:00`** — **세션 마무리 — 2026-11-23 카드뉴스 발행 복구: 06:48 자동 실행이 브리핑 원고 생성(06:49) 후 중단된 것을 확인, 링크 25건 HTTP 200·제목 일치 검수 후 오분류(경제 '띠별 운세', AI/IT 아동기사·배민·GLP-1) 정정하고 ZDNet AI칩·바이브코딩 기사 2건으로 보충, 카드뉴스 생성·푸시(homepage 6c61f7e)·라이브 HTTP 200 확인. 403 링크 3건(byline 2·arstechnica 1) 제외.**
-  - [자동수집 · Git] 마지막 세션(2026-11-21T12:09+09:00) 이후:
-    · homepage master: HEAD 76633be / origin 76633be ·작업트리 변경 5 :: 6c61f7e 자동: 카드뉴스 갱신 (2026-11-23) / 3dd63e5 진행 기록: 인계 갱신 (update-handover auto) / 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21)
-    · llm-wiki master: HEAD f6565243 / origin f6565243 ·작업트리 변경 1 :: (커밋 없음)
-    · harness  main: HEAD c490527 / origin c490527 :: bb2be11 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - 상세(자동): 콘텐츠 커밋 homepage@6c61f7e (자동: 카드뉴스 갱신 2026-11-23) · 인계 갱신 0b55ba4·90ec44a
 
 ## 확정·상태 변경
 - **수학사 1권 착수** — 1-1 「왜 수학인가」 완성·도판 7종 승인·**발행 대기**(E-basis 18,954 · 게이트 23/23 · DAV 32/32). 1-2 「기록의 발명 — 토큰에서 문자로」 완성·도판 7종 승인·**발행 대기**(18,893 · 23/23 · 31/31). 목차 v3 적용.
