@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-04T21:06+09:00`** — **세션 — 세계사 1~3권 원고 역추출(홈페이지 라이브 EPUB → MD)**: ① **원본** — homepage `epub/history1~3.epub`(라이브 Supabase 객체와 SHA-256 동일 확인). ② **산출** — `volume1/이야기_세계사_1.md`(39화·각주 47) · `volume2/이야기_세계사_2.md`(34화·63) · `volume3/이야기_세계사_3.md`(15화·26). 4~6권과 같은 형식(프런트매터·작가의 말·목차·`## 제N화`·`[^N]` 정의). ③ **검증** — 화수·TOC 일치, 각주 마커↔정의 1:1, 본문 분량 원본 대비 -0.14/-0.18/-0.07%, 원시 HTML·엔티티 0, 줄바꿈 단어 붙임 보정. ④ **예외** — 원본 EPUB에서 위치가 소실된 각주 6건(1권 24·27·28·38화, 2권 64화)은 화 끝에 부착하고 스크립트 경고로 기록. 지도 SVG·캡션은 원고 규격에 따라 제외. ⑤ **도구** — `scripts/epub_to_history_md.py` 추가. ⑥ **git** — llm-wiki `85126d10` push. **다음 = 무진님 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-04T20:42+09:00) 이후:
+    · homepage master: HEAD 75eb359 / origin 75eb359 ·작업트리 변경 5 :: 75eb359 진행 기록: 인계 갱신 (update-handover auto) / 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
+    · llm-wiki master: HEAD 85126d10 / origin 85126d10 ·작업트리 변경 1 :: 85126d10 세계사 1~3권 원고 역추출 — 홈페이지 라이브 EPUB에서 MD 생성 / bfcbedb0 docs(HANDOVER): 2026-12-04 도해 30종 재제작·1~13화 재발행 반영 / 43b41220 철학사 1권 1~11화·2권 12~13화 도해 30종 — 44/32/24 재제작
+    · harness  main: HEAD 9129f4e / origin 9129f4e :: 9129f4e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / fb3c6a2 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-04T20:42+09:00`** — **세션 — 세계사 4~6권 EPUB 세로쓰기 수정·재업로드 + 리더 EPUB 캐시 v2**: ① **원인** — EPUB 내부 `Style0001.css`의 `writing-mode: vertical-rl`이 4~6권 빌드에만 들어가 있었음(1~3권 정상). ② **수정** — 로컬 EPUB 5개(4·5·6권·temp_history4·history4_with_maps) CSS 패치, 빌드 스크립트 3개에서 해당 규칙 제거, Supabase Storage 4·5·6권 재업로드. ③ **캐시** — `reader.html`의 EPUB 캐시 `epub-cache-v1`→`v2` 및 v1 삭제(기존 캐시로 옛 책이 재사용되던 문제). ④ **검증** — Storage 6권 전량 재다운로드 후 세로쓰기 0건, 프로젝트 EPUB 전량 재스캔 0건, 라이브 `reader.html` HTTP 200·`epub-cache-v2` 확인. ⑤ **git** — homepage `0e54785`(EPUB 5개)·`4f731fe`(리더 캐시) push. ⑥ **조사** — 세계사 지도 출처는 AI 생성(GenerateImage)이며, 5·6권 지도는 무진님 지시(2026-05-21 "지도는 제외하고 작업해")로 미제작·커서 AI 하청 예정. **다음 = 무진님 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-04T09:57+09:00) 이후:
     · homepage master: HEAD 4f731fe / origin 4f731fe ·작업트리 변경 5 :: 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
@@ -93,14 +101,6 @@
     · harness  main: HEAD c490527 / origin c490527 :: bb2be11 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - 상세(자동): 콘텐츠 커밋 homepage@6c61f7e (자동: 카드뉴스 갱신 2026-11-23) · 인계 갱신 0b55ba4·90ec44a
-
-- 시각(ISO): **`2026-11-21T12:09+09:00`** — **세션 마무리 — 오늘자 카드뉴스 발행 확인(콘텐츠 작업 없음)**: 인계 문서(HANDOVER·progress·handover-RULES)를 읽고 브리핑 자동 발행을 확인했다. 오늘자 발행은 06:41 시작 → 06:45 브리핑·카드뉴스 생성 → 06:45:37 push(`0c52cbc`) → **06:46:48 HTTP 200** · exit 0으로 이미 완료되어 있었다(제가 재실행했을 때는 15분 락으로 스킵). 로그 `F:\backup\briefing-2026-11-21.log`. 코드·원고 변경 0건 — 다음 작업은 인계 그대로이다.
-  - [자동수집 · Git] 마지막 세션(2026-11-18T09:35+09:00) 이후:
-    · homepage master: HEAD 0c52cbc / origin 0c52cbc ·작업트리 변경 5 :: 0c52cbc 자동: 카드뉴스 갱신 (2026-11-21) / dc87a14 docs(handover): 인계 정정 — 각주 재편 완료·49화 네이서 초상 항목 삭제 / c0b86cc 자동: 카드뉴스 갱신 (2026-11-18)
-    · llm-wiki master: HEAD f6565243 / origin f6565243 ·작업트리 변경 1 :: f6565243 docs(handover): 인계 정정 — 4권 범위 표기·49화 네이서 초상 상태
-    · harness  main: HEAD 1e4eb5c / origin 1e4eb5c :: 1e4eb5c docs(desktop-handoff): 인계 정정 — 각주 재편 완료·49화 네이서 초상 항목 삭제 / de9ad23 docs(desktop-handoff): 각주 재편 잔여 표기 정정 — B1~B11 전량 완료
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
 ## 확정·상태 변경
 - **수학사 1권 착수** — 1-1 「왜 수학인가」 완성·도판 7종 승인·**발행 대기**(E-basis 18,954 · 게이트 23/23 · DAV 32/32). 1-2 「기록의 발명 — 토큰에서 문자로」 완성·도판 7종 승인·**발행 대기**(18,893 · 23/23 · 31/31). 목차 v3 적용.
