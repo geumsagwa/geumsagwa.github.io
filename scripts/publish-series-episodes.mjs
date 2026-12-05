@@ -176,6 +176,13 @@ const SERIES_MAP = {
         excerpt: "12세기 톨레도의 서재에서 유대인 학자가 아랍어 책을 읽고 그리스도교 성직자가 라틴어로 받아 적었다. 그리스어에서 시리아어로, 다시 아랍어로, 라틴어로 — 오백 년의 번역 여행이 아리스토텔레스를 유럽에 되돌려 놓았다. 존재와 본질을 가른 아비센나, '주석가' 아베로에스, 『방황하는 자들을 위한 안내서』의 마이모니데스. 유럽이 오래 잊었던 세 이름과 그 연결고리를 따라간다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-22-avicenna.jpg",
       },
+      23: {
+        dir: "F:/wiki/manuscripts/philosophy/volume2",
+        file: "2권_23화_01_르네상스-인간의-재발견.md",
+        title: "제23화 르네상스 — 인간의 재발견",
+        excerpt: "1341년 4월, 로마 카피톨리노 언덕에서 한 시인이 천 년 만에 월계관을 받았다. 프란체스코 페트라르카였다. 그는 수도원 서고를 뒤져 잊혀진 옛 책을 꺼내고, 옛사람의 말로 글을 쓰고, 옛사람에게 편지를 보냈다. 그가 시작한 일은 그리스어를 다시 배우고 플라톤을 되살리고 사람을 그림의 한가운데에 세우는 르네상스로 이어졌다. 피치노, 피코, 레오나르도, 미켈란젤로 — 인간을 다시 발견한 시대를 따라간다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-23-petrarch.jpg",
+      },
     },
   },
   psychology: {
