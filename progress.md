@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-05T21:25+09:00`** — **세션 — 철학사 20~23화 수정·전체 재검증·21~23화 발행**: ① **20화** — §7 몸과 관계 중복 3문장 삭제, '큰 싸움' 문장을 몸의 부활 대목 뒤로 이동, '하나의 지성' 문장을 §8 이론 소개 뒤로 이동, §8 금지령 중복 3문장 삭제·시대 배경 보강 후 **id=77 재발행**. ② **21화** — '아무 소리나가' 조사·'죽은 뒤에도' 수정 → 전체 재검증(게이트 23/23 · DAV 53/0 · 도해 3종 PASS · E-basis 19,362) → **id=78 발행**(카드 ockham). ③ **22화** — 마이모니데스 의사·살라딘 중복 2문장 삭제, '유대-아랍어' 각주 [^38] 신설(41/41) → 전체 재검증(23/23 · 54/0 · 도해 PASS · E-basis 21,501) → **id=79 발행**(카드 avicenna). ④ **23화** — §6 플라톤 우선 순서 수정, 그림3 라벨·캡션 '눈앞의 세계', '900가지'·'8세기' 표기, '인체도'·'만든' 수정, 세례당 각주 [^42] 신설(54/54), §9 중세의 몸 보기 보강, 레오나르도 풀네임·헬리콥터형 비행 기계 보강, 폼포나치 문단 삭제(53/53) → 전체 재검증(23/23 · E-basis 24,300 · DAV 72/0 · 도해 3종 · 도판 7/7) → **id=80 발행**(카드 petrarch). ⑤ **git** — llm-wiki `ea82d76b` · homepage `6aea622` push. **다음 = 철학사 24화 이후 수정·발행 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-04T21:26+09:00) 이후:
+    · homepage master: HEAD 6aea622 / origin 6aea622 ·작업트리 변경 5 :: 6aea622 feat(publish): 철학사 23화 발행 설정·카드 이미지 추가 / 86f3a60 feat(publish): 철학사 22화 발행 설정·카드 이미지 추가 / a9d0349 feat(publish): 철학사 21화 발행 설정·카드 이미지 추가 / 921aaa5 진행 기록: 인계 갱신 (update-handover auto) / 6461774 진행 기록: 인계 갱신 (update-handover auto) / 75eb359 진행 기록: 인계 갱신 (update-handover auto) / 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자
+    · llm-wiki master: HEAD ea82d76b / origin ea82d76b ·작업트리 변경 1 :: ea82d76b 2권 23화 — 전체 재검증·발행 기록(id=80) / 48075782 2권 23화 — 폼포나치 문단 삭제·각주 재정렬 (무진님 지시) / 4a281e53 2권 23화 — 레오나르도의 헬리콥터형 비행 기계 스케치 보강 (무진님 지시) / 81924a8b 2권 23화 — '레오나르도'를 '레오나르도 다 빈치'로 표기 (무진님 지시) / 6921d080 2권 23화 — §9에 중세의 몸 보기 서술 보강 (무진님 지시) / 782f2449 2권 23화 — '피렌체 세례당' 각주 신설·뒤 각주 재정렬 (무진님 지시) / 59e03ab2 2권 23화 — '나체 조각을 세운'을 '만든'으로 수정 (무진님 지시) / 80d7a05a 2권 23화 — '사람을'을 '인체도'로 수정 (무진님 지시) / 411
+    · harness  main: HEAD 4dc0c65 / origin 4dc0c65 :: 4dc0c65 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 0695c9d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9129f4e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / fb3c6a2 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-04T21:26+09:00`** — **세션 — 세계사 1~4권 원고를 5·6권 형식으로 통일**: ① **화별 파일 105개** — 1권 39 · 2권 34 · 3권 15 · 4권 17, `{권}권_{화}화.md` · H1 `# 제N화 — 제목` · 화별 각주 1~k 정의. ② **편집본** — 제목 em dash 적용, 권별 전역 각주 번호 유지하며 정의를 각 화 뒤로 이동, 4권 제91화의 중복 번호(1,2,3)를 전역 순번으로 정규화. ③ **검증** — 본문 불일치 0, 화별/편집본 각주 마커↔정의 1:1 PASS(47·63·26·89). ④ **git** — llm-wiki `a39f8d3e` push(110파일). ⑤ **도구** — `scripts/split_history_chapters.py` 추가. **다음 = 무진님 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-04T21:06+09:00) 이후:
     · homepage master: HEAD 6461774 / origin 6461774 ·작업트리 변경 5 :: 6461774 진행 기록: 인계 갱신 (update-handover auto) / 75eb359 진행 기록: 인계 갱신 (update-handover auto) / 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
@@ -81,14 +89,6 @@
     · homepage master: HEAD 661ab4d / origin 661ab4d ·작업트리 변경 5 :: 661ab4d feat(publish): 철학사 19화 발행 설정·카드 이미지 추가 / 445e29f 진행 기록: 인계 갱신 (update-handover auto) / d5c250f 자동: 카드뉴스 갱신 (2026-11-27)
     · llm-wiki master: HEAD 393e2838 / origin 393e2838 ·작업트리 변경 1 :: 393e2838 docs(HANDOVER): 2026-11-27 철학사 19화 발행 반영 / 83dc0115 2권 19화 — 지시 반영·전체 재검증·발행(id=76) / ab3fcf4f docs(HANDOVER): 2026-11-17 keepalive·11-26 철학사 18화 발행 반영
     · harness  main: HEAD 6a6e400 / origin 6a6e400 :: 6a6e400 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-11-27T06:47+09:00`** — **세션 — 인계 동기 갱신(HANDOVER 143차 → 2026-11-26 상태) + 5미러 동기**: `F:\wiki\HANDOVER.md`를 143차(11-08)에서 멈춘 상태에서 최신으로 갱신했다 — TL;DR에 18화 재검증·발행(id=75 · 게이트 23/23 · E-basis 16,600 · DAV 45/45)과 11-17 keepalive 복구 항목 추가, 현재 상태를 「18화까지 발행·19~80화 미발행」으로 정정, 다음 세션 우선순위를 19화로 갱신, 갱신 노트 2건(11-17·11-26) 추가. llm-wiki `ab3fcf4f` 커밋·푸시. 코드·원고 변경 0건 — 다음 작업은 인계 그대로(철학사 19화 지시 대기).
-  - [자동수집 · Git] 마지막 세션(2026-11-26T22:32+09:00) 이후:
-    · homepage master: HEAD d5c250f / origin d5c250f ·작업트리 변경 5 :: d5c250f 자동: 카드뉴스 갱신 (2026-11-27) / d19ccc9 진행 기록: 인계 갱신 (update-handover auto) / 2748c1a feat(publish): 철학사 18화 발행 항목·카드 이미지 추가 / 6af32e2 fix(keepalive): 오류 분류 수정 — 401·403만 인증 실패, 그 외는 서버 오류로 기록 / eadf13d 자동: 카드뉴스 갱신 (2026-11-26)
-    · llm-wiki master: HEAD ab3fcf4f / origin ab3fcf4f ·작업트리 변경 1 :: ab3fcf4f docs(HANDOVER): 2026-11-17 keepalive·11-26 철학사 18화 발행 반영 / 2e0075ce 2권 18화 — 발행 기록(id=75) 추가 / 349f7232 2권 18화 — 전체 재검증: 사실·문장부호·문장 수정, 발행 준비
-    · harness  main: HEAD 0bdd8dd / origin 0bdd8dd :: 0bdd8dd docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
