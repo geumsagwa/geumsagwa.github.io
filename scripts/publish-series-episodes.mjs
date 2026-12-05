@@ -169,6 +169,13 @@ const SERIES_MAP = {
         excerpt: "1328년 4월 아비뇽의 밤, 프란치스코회 수도사 오컴의 윌리엄은 교황의 도시를 배에 몸을 실어 빠져나갔다. '필요 없는 것을 가정하지 말라'는 짧은 규칙 하나로 그는 백 년 넘게 얽힌 보편 논쟁을 잘라냈다. 낱개만이 실제로 있고 이름은 뜻을 담은 표시일 뿐이라는 유명론, 신은 증명할 수 없다는 두 가지 앎의 길, 교회와 국가의 경계, 그리고 근대 과학이 이어받은 면도날 — 근대의 문턱에 선 사람의 생애를 따라간다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-21-ockham.jpg",
       },
+      22: {
+        dir: "F:/wiki/manuscripts/philosophy/volume2",
+        file: "2권_22화_01_이슬람과-유대-철학-잊혀진-연결고리.md",
+        title: "제22화 이슬람과 유대 철학 — 잊혀진 연결고리",
+        excerpt: "12세기 톨레도의 서재에서 유대인 학자가 아랍어 책을 읽고 그리스도교 성직자가 라틴어로 받아 적었다. 그리스어에서 시리아어로, 다시 아랍어로, 라틴어로 — 오백 년의 번역 여행이 아리스토텔레스를 유럽에 되돌려 놓았다. 존재와 본질을 가른 아비센나, '주석가' 아베로에스, 『방황하는 자들을 위한 안내서』의 마이모니데스. 유럽이 오래 잊었던 세 이름과 그 연결고리를 따라간다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-22-avicenna.jpg",
+      },
     },
   },
   psychology: {
