@@ -197,6 +197,13 @@ const SERIES_MAP = {
         excerpt: "1513년 2월, 피렌체의 감옥. 메디치 가문을 몰아내려는 음모에 가담했다는 의심을 받고 고문을 당하던 사내가 있었다. 니콜로 마키아벨리, 몇 달 전까지 공화국의 서기장이었다. 풀려난 그는 피렌체 밖 농장의 밤에 『군주론』을 쓴다. 정치를 도덕의 이상이 아니라 있는 그대로 보려 한 사람 — 도시국가의 분열, 용병의 배신, 체사레 보르자의 몰락, 시민군의 꿈, 그리고 운명과 덕의 싸움을 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-25-machiavelli.jpg",
       },
+      26: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_26화_01_과학-혁명-세계의-재발견.md",
+        title: "제26화 과학 혁명 — 세계의 재발견",
+        excerpt: "1687년 여름, 런던의 인쇄소에서 핼리는 뉴턴의 책을 찍고 있었다. 144년 전에는 코페르니쿠스가 지구가 태양 둘레를 돈다는 책을 손에 쥔 채 세상을 떠났다. 그사이 사람들이 세계를 보는 눈은 통째로 달라졌다. 천동설의 하늘을 깨고, 갈릴레이의 망원경과 케플러의 타원, 뉴턴의 법칙으로 하늘과 땅을 하나로 묶기까지 — 과학 혁명의 150년, 그리고 '우리는 무엇을 어떻게 알 수 있는가'라는 철학의 물음을 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-26-copernicus.jpg",
+      },
     },
   },
   psychology: {
