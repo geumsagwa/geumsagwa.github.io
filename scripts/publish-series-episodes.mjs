@@ -183,6 +183,13 @@ const SERIES_MAP = {
         excerpt: "1341년 4월, 로마 카피톨리노 언덕에서 한 시인이 천 년 만에 월계관을 받았다. 프란체스코 페트라르카였다. 그는 수도원 서고를 뒤져 잊혀진 옛 책을 꺼내고, 옛사람의 말로 글을 쓰고, 옛사람에게 편지를 보냈다. 그가 시작한 일은 그리스어를 다시 배우고 플라톤을 되살리고 사람을 그림의 한가운데에 세우는 르네상스로 이어졌다. 피치노, 피코, 레오나르도, 미켈란젤로 — 인간을 다시 발견한 시대를 따라간다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-23-petrarch.jpg",
       },
+      24: {
+        dir: "F:/wiki/manuscripts/philosophy/volume2",
+        file: "2권_24화_01_에라스무스와-종교개혁.md",
+        title: "제24화 에라스무스와 종교개혁 — 알을 낳은 사람과 부화시킨 사람",
+        excerpt: "1521년 4월, 독일 보름스. 제국의 회의 앞에 선 루터는 자기 글을 취소하라는 요구를 거부했다. 그 방에 서 있지 않은 사람이 있었다. 네덜란드의 학자 에라스무스다. 같은 뿌리에서 시작한 두 사람은 왜 끝내 다른 길을 걸었을까. 『우신예찬』으로 교회를 웃음으로 찌른 인문학자와 95개조 반박문으로 유럽을 갈라놓은 수도사 — 알을 낳은 사람과 부화시킨 사람의 이야기를 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-24-erasmus.jpg",
+      },
     },
   },
   psychology: {
