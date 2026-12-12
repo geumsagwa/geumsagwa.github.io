@@ -190,6 +190,13 @@ const SERIES_MAP = {
         excerpt: "1521년 4월, 독일 보름스. 제국의 회의 앞에 선 루터는 자기 글을 취소하라는 요구를 거부했다. 그 방에 서 있지 않은 사람이 있었다. 네덜란드의 학자 에라스무스다. 같은 뿌리에서 시작한 두 사람은 왜 끝내 다른 길을 걸었을까. 『우신예찬』으로 교회를 웃음으로 찌른 인문학자와 95개조 반박문으로 유럽을 갈라놓은 수도사 — 알을 낳은 사람과 부화시킨 사람의 이야기를 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-24-erasmus.jpg",
       },
+      25: {
+        dir: "F:/wiki/manuscripts/philosophy/volume2",
+        file: "2권_25화_01_마키아벨리와-정치철학의-탄생.md",
+        title: "제25화 마키아벨리와 정치철학의 탄생 — 정치를 있는 그대로 본 사람",
+        excerpt: "1513년 2월, 피렌체의 감옥. 메디치 가문을 몰아내려는 음모에 가담했다는 의심을 받고 고문을 당하던 사내가 있었다. 니콜로 마키아벨리, 몇 달 전까지 공화국의 서기장이었다. 풀려난 그는 피렌체 밖 농장의 밤에 『군주론』을 쓴다. 정치를 도덕의 이상이 아니라 있는 그대로 보려 한 사람 — 도시국가의 분열, 용병의 배신, 체사레 보르자의 몰락, 시민군의 꿈, 그리고 운명과 덕의 싸움을 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-25-machiavelli.jpg",
+      },
     },
   },
   psychology: {
