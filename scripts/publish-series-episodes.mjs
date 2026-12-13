@@ -211,6 +211,13 @@ const SERIES_MAP = {
         excerpt: "1626년 3월, 눈 내린 언덕에서 닭을 사서 눈을 채워 넣던 노인은 영국의 대법관까지 지낸 프랜시스 베이컨이었다. 그는 발견 그 자체가 아니라 발견하는 방법을 붙들었다. 아리스토텔레스의 논리를 넘어 네 가지 우상을 걷어내고, 표와 실험으로 자연에 물음을 던지는 새 도구를 세우기까지 — 관찰과 실험, 그리고 함께 확인하는 학문의 방식을 연 사람의 이야기를 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-27-bacon.jpg",
       },
+      28: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_28화_01_데카르트-나는-생각한다.md",
+        title: "제28화 데카르트 ① — 나는 생각한다",
+        excerpt: "1637년 라이덴에서 저자 이름 없이 나온 『방법서설』. 그 안의 한 문장은 하루아침에 나오지 않았다. 난로방의 겨울, 네 가지 규칙, 감각과 꿈과 악마를 지나는 의심 끝에 남은 '나는 생각한다'까지 — 데카르트가 확실성의 출발점을 세우는 과정을 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-28-descartes.jpg",
+      },
     },
   },
   psychology: {
