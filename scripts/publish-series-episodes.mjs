@@ -204,6 +204,13 @@ const SERIES_MAP = {
         excerpt: "1687년 여름, 런던의 인쇄소에서 핼리는 뉴턴의 책을 찍고 있었다. 144년 전에는 코페르니쿠스가 지구가 태양 둘레를 돈다는 책을 손에 쥔 채 세상을 떠났다. 그사이 사람들이 세계를 보는 눈은 통째로 달라졌다. 천동설의 하늘을 깨고, 갈릴레이의 망원경과 케플러의 타원, 뉴턴의 법칙으로 하늘과 땅을 하나로 묶기까지 — 과학 혁명의 150년, 그리고 '우리는 무엇을 어떻게 알 수 있는가'라는 철학의 물음을 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-26-copernicus.jpg",
       },
+      27: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_27화_01_베이컨-방법의-시대.md",
+        title: "제27화 베이컨 — 방법의 시대",
+        excerpt: "1626년 3월, 눈 내린 언덕에서 닭을 사서 눈을 채워 넣던 노인은 영국의 대법관까지 지낸 프랜시스 베이컨이었다. 그는 발견 그 자체가 아니라 발견하는 방법을 붙들었다. 아리스토텔레스의 논리를 넘어 네 가지 우상을 걷어내고, 표와 실험으로 자연에 물음을 던지는 새 도구를 세우기까지 — 관찰과 실험, 그리고 함께 확인하는 학문의 방식을 연 사람의 이야기를 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-27-bacon.jpg",
+      },
     },
   },
   psychology: {
