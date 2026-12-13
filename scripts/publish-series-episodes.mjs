@@ -218,6 +218,13 @@ const SERIES_MAP = {
         excerpt: "1637년 라이덴에서 저자 이름 없이 나온 『방법서설』. 그 안의 한 문장은 하루아침에 나오지 않았다. 난로방의 겨울, 네 가지 규칙, 감각과 꿈과 악마를 지나는 의심 끝에 남은 '나는 생각한다'까지 — 데카르트가 확실성의 출발점을 세우는 과정을 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-28-descartes.jpg",
       },
+      29: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_29화_01_데카르트-몸과-마음-그리고-신.md",
+        title: "제29화 데카르트 ② — 몸과 마음, 그리고 신",
+        excerpt: "1643년 5월, 스물네 살의 엘리자베스 공주가 데카르트에게 편지를 보냈다. 생각하는 실체가 어떻게 몸을 움직이는가. 그 질문은 그의 철학에서 가장 약한 곳을 찔렀다. 신을 증명하고 세계를 회복한 뒤에도 남은 정신과 몸의 간격 — 데카르트와 공주의 대화, 그리고 그 뒤 삼백 년의 심신 문제를 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-29-elisabeth.jpg",
+      },
     },
   },
   psychology: {
