@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-14T03:35+09:00`** — **세션 — 각주 1차 사료 679건·DAV 14건·도판 폰트 120종·도판 등급 561점·문체 17건·최종 게이트 77/77**: ① **각주**: 심리 1~45화 위키 인용 **679건**을 원전·권위 문헌으로 교체, 잔여 `_wp` 0. ② **DAV**: 철학 17~26·심리 1~45 기록 수정 잔여 **14건** 정정(철학 11·20·22·24, 심리 10·11·12·23·25), 철학 11~16·20·26의 `DAV n/n OK`를 캐시 키워드 확인으로 정정. ③ **도판 폰트 48/36/28**: 심리 48종·철학 64종(44~48·54·61~75)·수학 8종 **120종** 변환, `verify-diagrams --stamp` PASS·720px 확인, 라벨 겹침·오타 5건 조정. ④ **도판 등급**: 철학 1~39·심리 1~75·수학 1~3 **561점** 1차 자동 분류(A 346/B 197/C? 18). ⑤ **문체**: `audit/문체-기준.md` 수립, 후보 741건 스캔, 반사실·수사·최상급 **17건** 수정. ⑥ **검증**: 발행분 **77/77 게이트 PASS**, 수정 도해 227/236 PASS(FAIL 9는 미사용 영문 후보 이미지). ⑦ **판단 대기**: `audit/판단-요청.md` — 도판 폰트 잔여(심리 125점·철학 40~43·49~53·76~80), 등급 B/C? 검토, 문체 잔여, 철학 위키 참조 108곳, 도판 누락 8점, 재발행 범위. ⑧ **git**: llm-wiki master `9e2f88c4`→`a6a8b56d` push.
+  - [자동수집 · Git] 마지막 세션(2026-12-13T20:18+09:00) 이후:
+    · homepage master: HEAD d958199 / origin d958199 ·작업트리 변경 5 :: d958199 진행 기록: 인계 갱신 (update-handover auto) / bfb9a77 철학사 29화 발행 — 데카르트 ② (무진님 지시) / 64545be 철학사 28화 발행 — 데카르트 ① (무진님 지시) / 0622b1a feat(publish): 철학사 27화 발행 설정·카드 이미지 추가 / e66b785 자동: 카드뉴스 갱신 (2026-12-13)
+    · llm-wiki master: HEAD a6a8b56d / origin a6a8b56d ·작업트리 변경 1 :: a6a8b56d 심리 도해 4종 — 재생성 메타데이터 동기 (무진님 지시) / 4d3c4522 판단 요청 — 영문 후보 이미지 9점 기록 (무진님 지시) / 24c5047d 판단 요청 — 재발행 대기 범위 기록 (무진님 지시) / 5cb9596b 판단 요청 — 철학 위키 참조 108곳 기록 (무진님 지시) / 9add48a1 문체 후보 재스캔 — 수정 17건 반영 (무진님 지시) / a3790f6c 판단 요청 갱신 — 도판 폰트 변환 현황 (무진님 지시) / 329e6bfc 철학 도해 6종 — 폰트 48/36/28 변환 (무진님 지시) / 37f57da6 철학 도해 9종 — 폰트 48/36/28 변환·도판 누락 기록 (무진님 지시) / 33223ff9 철학 도해 49종 — 폰트 48/36/28 변환 (무진님
+    · harness  main: HEAD 62ef1c4 / origin 62ef1c4 :: 62ef1c4 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-13T20:18+09:00`** — **[원고] 심리 1~4·8~11화 각주 위키 인용 124건을 1차 사료로 교체, 철학 17~26화 DAV 기록 정정, 철학 1~39화 도판 48/36/28 전환, 철학 27~29화 발행(id 84·85·86), 도판 등급표 1~29화 158점 1차 분류.**
   - [자동수집 · Git] 마지막 세션(2026-12-12T22:15+09:00) 이후:
     · homepage master: HEAD bfb9a77 / origin bfb9a77 ·작업트리 변경 5 :: bfb9a77 철학사 29화 발행 — 데카르트 ② (무진님 지시) / 64545be 철학사 28화 발행 — 데카르트 ① (무진님 지시) / 0622b1a feat(publish): 철학사 27화 발행 설정·카드 이미지 추가 / e66b785 자동: 카드뉴스 갱신 (2026-12-13) / 11d710e 진행 기록: 인계 갱신 (update-handover auto) / 4a3e9b2 feat(publish): 철학사 26화 발행 설정·카드 이미지 추가 / 3dcaeb5 fix(epub): 세계사 2권 — 신대륙 명칭 유래 각주 정정 반영·리더 캐시 v4 / 1ca8e31 feat(publish): 철학사 25화 발행 설정·카드 이미지 추가 / 5cc4b71 feat(publish): 철학사 24화 발행 설정
@@ -73,22 +81,6 @@
     · homepage master: HEAD 6461774 / origin 6461774 ·작업트리 변경 5 :: 6461774 진행 기록: 인계 갱신 (update-handover auto) / 75eb359 진행 기록: 인계 갱신 (update-handover auto) / 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
     · llm-wiki master: HEAD a39f8d3e / origin a39f8d3e ·작업트리 변경 1 :: a39f8d3e 세계사 1~4권 원고를 5·6권 형식으로 통일 / 85126d10 세계사 1~3권 원고 역추출 — 홈페이지 라이브 EPUB에서 MD 생성 / bfcbedb0 docs(HANDOVER): 2026-12-04 도해 30종 재제작·1~13화 재발행 반영 / 43b41220 철학사 1권 1~11화·2권 12~13화 도해 30종 — 44/32/24 재제작
     · harness  main: HEAD 0695c9d / origin 0695c9d :: 0695c9d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9129f4e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / fb3c6a2 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-04T21:06+09:00`** — **세션 — 세계사 1~3권 원고 역추출(홈페이지 라이브 EPUB → MD)**: ① **원본** — homepage `epub/history1~3.epub`(라이브 Supabase 객체와 SHA-256 동일 확인). ② **산출** — `volume1/이야기_세계사_1.md`(39화·각주 47) · `volume2/이야기_세계사_2.md`(34화·63) · `volume3/이야기_세계사_3.md`(15화·26). 4~6권과 같은 형식(프런트매터·작가의 말·목차·`## 제N화`·`[^N]` 정의). ③ **검증** — 화수·TOC 일치, 각주 마커↔정의 1:1, 본문 분량 원본 대비 -0.14/-0.18/-0.07%, 원시 HTML·엔티티 0, 줄바꿈 단어 붙임 보정. ④ **예외** — 원본 EPUB에서 위치가 소실된 각주 6건(1권 24·27·28·38화, 2권 64화)은 화 끝에 부착하고 스크립트 경고로 기록. 지도 SVG·캡션은 원고 규격에 따라 제외. ⑤ **도구** — `scripts/epub_to_history_md.py` 추가. ⑥ **git** — llm-wiki `85126d10` push. **다음 = 무진님 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-04T20:42+09:00) 이후:
-    · homepage master: HEAD 75eb359 / origin 75eb359 ·작업트리 변경 5 :: 75eb359 진행 기록: 인계 갱신 (update-handover auto) / 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
-    · llm-wiki master: HEAD 85126d10 / origin 85126d10 ·작업트리 변경 1 :: 85126d10 세계사 1~3권 원고 역추출 — 홈페이지 라이브 EPUB에서 MD 생성 / bfcbedb0 docs(HANDOVER): 2026-12-04 도해 30종 재제작·1~13화 재발행 반영 / 43b41220 철학사 1권 1~11화·2권 12~13화 도해 30종 — 44/32/24 재제작
-    · harness  main: HEAD 9129f4e / origin 9129f4e :: 9129f4e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / fb3c6a2 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-04T20:42+09:00`** — **세션 — 세계사 4~6권 EPUB 세로쓰기 수정·재업로드 + 리더 EPUB 캐시 v2**: ① **원인** — EPUB 내부 `Style0001.css`의 `writing-mode: vertical-rl`이 4~6권 빌드에만 들어가 있었음(1~3권 정상). ② **수정** — 로컬 EPUB 5개(4·5·6권·temp_history4·history4_with_maps) CSS 패치, 빌드 스크립트 3개에서 해당 규칙 제거, Supabase Storage 4·5·6권 재업로드. ③ **캐시** — `reader.html`의 EPUB 캐시 `epub-cache-v1`→`v2` 및 v1 삭제(기존 캐시로 옛 책이 재사용되던 문제). ④ **검증** — Storage 6권 전량 재다운로드 후 세로쓰기 0건, 프로젝트 EPUB 전량 재스캔 0건, 라이브 `reader.html` HTTP 200·`epub-cache-v2` 확인. ⑤ **git** — homepage `0e54785`(EPUB 5개)·`4f731fe`(리더 캐시) push. ⑥ **조사** — 세계사 지도 출처는 AI 생성(GenerateImage)이며, 5·6권 지도는 무진님 지시(2026-05-21 "지도는 제외하고 작업해")로 미제작·커서 AI 하청 예정. **다음 = 무진님 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-04T09:57+09:00) 이후:
-    · homepage master: HEAD 4f731fe / origin 4f731fe ·작업트리 변경 5 :: 4f731fe fix(reader): EPUB 캐시 버전 v2로 올리고 v1 삭제 — 수정 전 책 재사용 방지 / 0e54785 fix(epub): 세계사 4~6권 세로쓰기 CSS 제거 / b71b6b7 자동: 카드뉴스 갱신 (2026-12-04) / 5983106 진행 기록: 인계 갱신 (update-handover auto)
-    · llm-wiki master: HEAD bfcbedb0 / origin bfcbedb0 ·작업트리 변경 1 :: bfcbedb0 docs(HANDOVER): 2026-12-04 도해 30종 재제작·1~13화 재발행 반영 / 43b41220 철학사 1권 1~11화·2권 12~13화 도해 30종 — 44/32/24 재제작
-    · harness  main: HEAD fb3c6a2 / origin fb3c6a2 :: fb3c6a2 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
