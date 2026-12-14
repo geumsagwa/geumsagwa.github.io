@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T08:50+09:00`** — **[원고] 심리 1권 13화 무도판 확정**: 자리표시였던 인체측정 연구소 그림 3 삭제, 기존 그림 4(회귀·상관)를 그림 3으로 재번호·파일명 변경, placeholder 파일 삭제. 도판 3종, 게이트 23/23 PASS(E-basis 24,547), 대장 남음 0·도판 등급표 갱신, llm-wiki `cda8b093`·`0ac55eb8` push.
+  - [자동수집 · Git] 마지막 세션(2026-12-15T08:48+09:00) 이후:
+    · homepage master: HEAD f49ff63 / origin f49ff63 ·작업트리 변경 5 :: f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
+    · llm-wiki master: HEAD 0ac55eb8 / origin 0ac55eb8 ·작업트리 변경 3 :: 0ac55eb8 docs(HANDOVER): 2026-12-15 5차 — 심리 1-13 무도판 확정 / cda8b093 심리 1-13 그림 3 무도판 확정 — 자리표시 삭제·그림 4→3 재번호 (무진님 지시) / 183498ab 수학사 1-3·1-4 도판 7종 승인 반영 (무진님 승인) / 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOVER): 2026-12-15 4차 — 수학 1-4 초고·도판 반영 / 9cabe0a0 수학사 1-4 — 이집트: 나일강이 만든 측량과 분수 초고·도판 (무진님 지시) / 874ea1ed docs(HANDOVER): 2026-12-15 3차 — 수학 1-3 마무리 반영 / 178606e5 수학
+    · harness  main: HEAD 44909c7 / origin 44909c7 :: 44909c7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f9ed3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T08:48+09:00`** — **[완료] 수학사 1-3·1-4 도판 7종씩 무진님 승인**: 1-3·1-4 검토내용 상태를 "도판 7종 승인 완료 · 발행 대기"로 갱신, HANDOVER 반영, llm-wiki `183498ab` push. **다음 = 1-3·1-4 발행 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-15T08:46+09:00) 이후:
     · homepage master: HEAD 2bd843c / origin 2bd843c ·작업트리 변경 5 :: 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
@@ -92,14 +100,6 @@
   - **도판**: 철학 1~39화 도해 48/36/28 전환·verify PASS. 도판 등급표 `audit/도판-등급-표.md`(A 84/B 57/C? 17).
   - **미반영**: 심리 1~4·8~11화 각주 수정은 발행본에 아직 반영되지 않음(재발행 필요). 철학 30~39화 도판은 미발행분인데 전환만 완료.
   - **다음 작업**: 심리 1~45화 도판 폰트·등급 → 각주 5~45화 → 문체 기준 → 미발행분(철학 30+, 심리 46~75, 수학).
-
-- 시각(ISO): **`2026-12-12T22:15+09:00`** — **2026-12-12 세션 — 브리핑 스크립트 개선·철학사 24~26화 발행·세계사 2권 EPUB 재빌드**: ① **브리핑** — `publish-briefing.ps1`을 기본 백그라운드 실행·20초 하트비트·`-Status`로 개선(harness `9383ee6`), 12-12 브리핑·카드뉴스 발행(homepage `b72ad0f`, HTTP 200). ② **철학사 24화** — 성직 자리·성물 매매 문장 수정, '르네상스의 북상' 실제 해안선 지도 제작·§1 그림 1 삽입(기존 도판 2~8 재번호), 제목·범례 사이 채움판 교체, 『우신예찬』 문단 통합·'드러난' 수정. 게이트 23/23·DAV 75/75·도해 4종 PASS → **발행 id=81**(카드 `philosophy-24-erasmus`). ③ **철학사 25화** — 시민군 조직 문장 능동형 수정, DAV 80/80·게이트 23/23·도해 3종 PASS → **발행 id=82**(카드 `philosophy-25-machiavelli`). ④ **철학사 26화** — '피타고라스 학파'·'제목은' 삭제, DAV 121/121·게이트 23/23·도해 3종 PASS → **발행 id=83**(카드 `philosophy-26-copernicus`). ⑤ **세계사 2권 41화** — 신대륙 명칭 유래 각주 정정(베스푸치 1503 『Mundus Novus』, 프톨레마이오스 표기), `history2.epub` 재빌드·Supabase 업로드(SHA 일치)·리더 캐시 v4(homepage `3dcaeb5`). **다음 = 철학사 27화 이후 수정·발행 지시 대기, 미발행 6권 62~80화·수학사 1-1·1-2 발행 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-11T21:15+09:00) 이후:
-    · homepage master: HEAD 4a3e9b2 / origin 4a3e9b2 ·작업트리 변경 6 :: 4a3e9b2 feat(publish): 철학사 26화 발행 설정·카드 이미지 추가 / 3dcaeb5 fix(epub): 세계사 2권 — 신대륙 명칭 유래 각주 정정 반영·리더 캐시 v4 / 1ca8e31 feat(publish): 철학사 25화 발행 설정·카드 이미지 추가 / 5cc4b71 feat(publish): 철학사 24화 발행 설정·카드 이미지 추가 / b72ad0f 자동: 카드뉴스 갱신 (2026-12-12) / 8af9a3a 진행 기록: 인계 갱신 (update-handover auto) / 48e60b0 자동: 카드뉴스 갱신 (2026-12-11)
-    · llm-wiki master: HEAD 25db2bc5 / origin 25db2bc5 ·작업트리 변경 1 :: 25db2bc5 3권 26화 — '제목은' 삭제 (무진님 지시) / b0e96a92 2권 41화 — 신대륙 명칭 유래 정정·표기 수정 (무진님 지시) / 4ac185f2 3권 26화 — '피타고라스의 무리'를 '피타고라스 학파'로 수정 (무진님 지시) / bbf68225 2권 25화 — 시민군 조직 문장을 능동형으로 수정 (무진님 지시) / febbc0ff 2권 24화 — '책 속에서 드러난 … 민낯'으로 수정 (무진님 지시) / b5a3b4ae 2권 24화 — 『우신예찬』 문단 통합 (무진님 지시) / 07b6057a 2권 24화 — 그림 1 지도를 제목·범례 사이 채움판으로 교체 / 5f18096f 2권 24화 — 르네상스 북상 지도 삽입, 도판 2~8 재번호 (무진님 지시) / 0cc5bfbb 2권 2
-    · harness  main: HEAD 9383ee6 / origin 9383ee6 :: 9383ee6 fix(briefing): 백그라운드 실행·진행 하트비트·-Status 추가 / 22f8c00 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 20d6ea2 fix(briefing): 배포 확인을 70초 1회에서 20초 간격·최대 5분 폴링으로
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
 ## 확정·상태 변경
 - **수학사 1권 착수** — 1-1 「왜 수학인가」 완성·도판 7종 승인·**발행 대기**(E-basis 18,954 · 게이트 23/23 · DAV 32/32). 1-2 「기록의 발명 — 토큰에서 문자로」 완성·도판 7종 승인·**발행 대기**(18,893 · 23/23 · 31/31). 목차 v3 적용.
