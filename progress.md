@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T08:48+09:00`** — **[완료] 수학사 1-3·1-4 도판 7종씩 무진님 승인**: 1-3·1-4 검토내용 상태를 "도판 7종 승인 완료 · 발행 대기"로 갱신, HANDOVER 반영, llm-wiki `183498ab` push. **다음 = 1-3·1-4 발행 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-15T08:46+09:00) 이후:
+    · homepage master: HEAD 2bd843c / origin 2bd843c ·작업트리 변경 5 :: 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
+    · llm-wiki master: HEAD 183498ab / origin 183498ab ·작업트리 변경 3 :: 183498ab 수학사 1-3·1-4 도판 7종 승인 반영 (무진님 승인) / 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOVER): 2026-12-15 4차 — 수학 1-4 초고·도판 반영 / 9cabe0a0 수학사 1-4 — 이집트: 나일강이 만든 측량과 분수 초고·도판 (무진님 지시) / 874ea1ed docs(HANDOVER): 2026-12-15 3차 — 수학 1-3 마무리 반영 / 178606e5 수학사 1-3 — DAV 대조·사실 정정 5건·각주 전거 보강·그림6 배치 (무진님 지시) / dcf153fe docs(HANDOVER): 2026-12-15 2차 — 판단-요청 잔여 검토 반영 / e9d74c03 판
+    · harness  main: HEAD f9ed3e5 / origin f9ed3e5 :: f9ed3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T08:46+09:00`** — **[원고] 수학사 1-3 그림4 — ② 번호와 화살표 겹침 수정**: 세로 화살표를 ② 라벨 자리에서 위·아래 두 토막으로 끊어 라벨과 겹치지 않게 수정. verify-diagrams 3종 PASS, 720px 확인, llm-wiki `57a008ec` push.
   - [자동수집 · Git] 마지막 세션(2026-12-15T06:36+09:00) 이후:
     · homepage master: HEAD 71b9e79 / origin 71b9e79 ·작업트리 변경 5 :: 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
