@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T05:51+09:00`** — **[원고] 심리 도해 재제작 4차 — 남은 68종 완료(누적 148점)**: ① 2권 18·19·22·26·27화 11종. ② 3권 36·38화 3종. ③ 4권 44·46화 3종. ④ 5권 48~60화 23종. ⑤ 6권 64~75화 28종. 시리즈 양식(1200×896, 제목 48·라벨 36·보조 28)으로 재설계, verify-diagrams **75/75 PASS**(신규 68 + 기존 7), 720px 육안 확인. 대장 완료 148점·남음 1점(1권 13화 인체측정 연구소 원도판 미확보 보류). llm-wiki `92ec4983`·`78d79ff9` push. **다음 = 13화 보류 판단, 미발행분·재발행 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-14T09:40+09:00) 이후:
+    · homepage master: HEAD 026252b / origin 026252b ·작업트리 변경 5 :: 026252b 자동: 카드뉴스 갱신 (2026-12-15) / d711ede 자동: 카드뉴스 갱신 (2026-12-14) / fdebb87 진행 기록: 인계 갱신 (update-handover auto) / 3cffe21 진행 기록: 인계 갱신 (update-handover auto) / a200f71 진행 기록: 인계 갱신 (update-handover auto)
+    · llm-wiki master: HEAD 78d79ff9 / origin 78d79ff9 ·작업트리 변경 1 :: 78d79ff9 docs(HANDOVER): 2026-12-15 4차 세션 반영 — 심리 도해 재제작 68종 / 92ec4983 심리 도해 재제작 4차 — 남은 68종 완료 (무진님 지시) / dbd91ebb docs(HANDOVER): 마지막 갱신 줄에 도해 재제작 29종 반영 / 697a857f docs(HANDOVER): 2026-12-14 3차 세션 반영 — 심리 도해 재제작 29종 (무진님 지시) / b46dce87 audit(psychology): 도해 재제작 대장 — 완료 80·남음 69 (무진님 지시) / 0f657dff 심리 도해 재제작 3차 — 2권 15·16·17화 7종 (무진님 지시) / e213a474 심리 도해 재제작 2차 — 1권 8·9·14화 8종 (무진님 지시) / b2f74c
+    · harness  main: HEAD f8d3c0d / origin f8d3c0d :: f8d3c0d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / d995b24 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9e4a291 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-14T09:40+09:00`** — **[원고] 심리 도해 103종 재제작 착수 — 1차 29종 완료**: ① **1권** 4·5·6·7·8·9·10·14화 22종. ② **2권** 15·16·17화 7종. 구형 교재풍·가안을 시리즈 양식(1200×896, 제목 48·라벨 36·보조 28)으로 재제작하고 하단 요약 띠를 제거했다. verify-diagrams **29/29 PASS**. ③ **남은 69종**은 화별 목록을 `audit/psychology/도해-재제작-대장.md`에 기록했다. ④ **보류** — 1권 13화 인체측정 연구소는 1884년 원도판을 Commons·Wellcome에서 확보하지 못해 자리표시 유지. **다음 = 남은 69종을 화별로 계속 재제작(2권 18·19·22·26·27 → 3권 36·38 → 4~6권).**
   - [자동수집 · Git] 마지막 세션(2026-12-14T06:23+09:00) 이후:
     · homepage master: HEAD 3cffe21 / origin 3cffe21 ·작업트리 변경 5 :: 3cffe21 진행 기록: 인계 갱신 (update-handover auto) / a200f71 진행 기록: 인계 갱신 (update-handover auto)
