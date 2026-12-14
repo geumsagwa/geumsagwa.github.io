@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T08:46+09:00`** — **[원고] 수학사 1-3 그림4 — ② 번호와 화살표 겹침 수정**: 세로 화살표를 ② 라벨 자리에서 위·아래 두 토막으로 끊어 라벨과 겹치지 않게 수정. verify-diagrams 3종 PASS, 720px 확인, llm-wiki `57a008ec` push.
+  - [자동수집 · Git] 마지막 세션(2026-12-15T06:36+09:00) 이후:
+    · homepage master: HEAD 71b9e79 / origin 71b9e79 ·작업트리 변경 5 :: 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
+    · llm-wiki master: HEAD 57a008ec / origin 57a008ec ·작업트리 변경 3 :: 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOVER): 2026-12-15 4차 — 수학 1-4 초고·도판 반영 / 9cabe0a0 수학사 1-4 — 이집트: 나일강이 만든 측량과 분수 초고·도판 (무진님 지시) / 874ea1ed docs(HANDOVER): 2026-12-15 3차 — 수학 1-3 마무리 반영 / 178606e5 수학사 1-3 — DAV 대조·사실 정정 5건·각주 전거 보강·그림6 배치 (무진님 지시) / dcf153fe docs(HANDOVER): 2026-12-15 2차 — 판단-요청 잔여 검토 반영 / e9d74c03 판단-요청 잔여 검토 — 도판 등급 확정·최상급 6건·탈리 원리 재제작·각주 보강
+    · harness  main: HEAD a77f489 / origin a77f489 :: a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T06:36+09:00`** — **[원고] 수학사 1-4 이집트 초고·도판 완성**: ① 12절 원고 · E-basis **21,274**(18p 밴드) · 각주 6 · 단어 코너 3 · 논증 박스 2. ② 도판 7종 — 실사 4(큐빗 자·모스크바 파피루스·린드 파피루스 판본 XV·기자 대피라미드, 전부 PD/CC0) + 도해 3(배증 곱셈·단위분수·세케드, 48/36/28, verify PASS). ③ `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**. ④ llm-wiki `9cabe0a0`·`d97e3cfd` push. **다음 = 도판 7종 승인 대기, 승인 후 DAV 대장·발행.**
   - [자동수집 · Git] 마지막 세션(2026-12-15T06:22+09:00) 이후:
     · homepage master: HEAD 2998dfa / origin 2998dfa ·작업트리 변경 5 :: 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
@@ -82,14 +90,6 @@
     · homepage master: HEAD 4a3e9b2 / origin 4a3e9b2 ·작업트리 변경 6 :: 4a3e9b2 feat(publish): 철학사 26화 발행 설정·카드 이미지 추가 / 3dcaeb5 fix(epub): 세계사 2권 — 신대륙 명칭 유래 각주 정정 반영·리더 캐시 v4 / 1ca8e31 feat(publish): 철학사 25화 발행 설정·카드 이미지 추가 / 5cc4b71 feat(publish): 철학사 24화 발행 설정·카드 이미지 추가 / b72ad0f 자동: 카드뉴스 갱신 (2026-12-12) / 8af9a3a 진행 기록: 인계 갱신 (update-handover auto) / 48e60b0 자동: 카드뉴스 갱신 (2026-12-11)
     · llm-wiki master: HEAD 25db2bc5 / origin 25db2bc5 ·작업트리 변경 1 :: 25db2bc5 3권 26화 — '제목은' 삭제 (무진님 지시) / b0e96a92 2권 41화 — 신대륙 명칭 유래 정정·표기 수정 (무진님 지시) / 4ac185f2 3권 26화 — '피타고라스의 무리'를 '피타고라스 학파'로 수정 (무진님 지시) / bbf68225 2권 25화 — 시민군 조직 문장을 능동형으로 수정 (무진님 지시) / febbc0ff 2권 24화 — '책 속에서 드러난 … 민낯'으로 수정 (무진님 지시) / b5a3b4ae 2권 24화 — 『우신예찬』 문단 통합 (무진님 지시) / 07b6057a 2권 24화 — 그림 1 지도를 제목·범례 사이 채움판으로 교체 / 5f18096f 2권 24화 — 르네상스 북상 지도 삽입, 도판 2~8 재번호 (무진님 지시) / 0cc5bfbb 2권 2
     · harness  main: HEAD 9383ee6 / origin 9383ee6 :: 9383ee6 fix(briefing): 백그라운드 실행·진행 하트비트·-Status 추가 / 22f8c00 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 20d6ea2 fix(briefing): 배포 확인을 70초 1회에서 20초 간격·최대 5분 폴링으로
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-11T21:15+09:00`** — **2026-12-11 세션 — 브리핑 자동 발행·배포 확인 로직 수정**: ① **브리핑** — 오늘 브리핑 미발행(훅 미발화) 확인 후 `publish-briefing.ps1` 실행 → 브리핑·카드뉴스 생성·homepage `48e60b0` 푸시, 라이브 HTTP 200 확인. ② **거짓 실패 원인** — 고정 70초 후 1회 확인이 GitHub Pages 배포 지연과 겹쳐 실제 성공(1분 뒤 200)에도 exit 1(12-10·12-11 동일). ③ **수정** — 배포 확인을 20초 간격·최대 5분 폴링으로 변경, PowerShell 파서 검사 PASS·라이브 URL 폴링 200 감지 검증, harness `20d6ea2` push. **다음 = 수학사 1-3 바빌로니아 착수, 철학사 62~80화·수학사 1-1·1-2 발행 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-08T06:10+09:00) 이후:
-    · homepage master: HEAD 48e60b0 / origin 48e60b0 ·작업트리 변경 5 :: 48e60b0 자동: 카드뉴스 갱신 (2026-12-11) / 084c11d 자동: 카드뉴스 갱신 (2026-12-10) / 20414bd 진행 기록: 인계 갱신 (41화 각주 정리) / aeeeaf3 진행 기록: 인계 갱신 (39화 문단 복원) / aa4e4cc 진행 기록: 인계 갱신 (EPUB 재빌드·캐시 v3) / 77eae42 fix(reader): EPUB 캐시 v3로 올리고 v2 삭제 — 수정 전 책 재사용 방지 / d6ad391 진행 기록: 인계 갱신 (update-handover auto) / 8d479db fix(epub): 세계사 1·2권 — 철학사 정합화 수정 반영 / 5d5c7b2 자동: 카드뉴스 갱신 (2026-12-08)
-    · llm-wiki master: HEAD 87e96853 / origin 87e96853 ·작업트리 변경 1 :: 87e96853 docs(HANDOVER): 41화 각주 정리 반영 / c6e8b578 세계사 2권 41화 — 문단 앞 오각주·중복 각주 4 정의 제거 / c09f2949 docs(HANDOVER): 39화 누락 문단 복원 반영 / 9303daab 세계사 1권 39화 — EPUB 역추출 누락 문단 복원 (1420년 피렌체) / 0c688885 docs(HANDOVER): 리더 EPUB 캐시 v3 반영 / 137bbf34 docs(HANDOVER): 2026-12-08 세계사 1·2권 EPUB 재빌드·업로드 반영 / ee448ddd 세계사 2권 — 편집본 표기와 동기 (카톨릭→가톨릭 10, 카를루스→카롤루스 2)
-    · harness  main: HEAD 20d6ea2 / origin 20d6ea2 :: 20d6ea2 fix(briefing): 배포 확인을 70초 1회에서 20초 간격·최대 5분 폴링으로 / f9618bd docs(desktop-handoff): 인계 갱신 — 41화 각주 정리 / af23664 docs(desktop-handoff): 인계 갱신 — 39화 문단 복원 / a8e4917 docs(desktop-handoff): 인계 갱신 — EPUB 재빌드·캐시 v3 / e0f43f0 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
