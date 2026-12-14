@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T06:22+09:00`** — **[원고] 수학사 1-3 바빌로니아 마무리 — DAV 대조·사실 정정 5건·각주 전거 보강**: ① 사실 정정 5건(기원전 3천 년, 플림프턴 322 피타고라스 문장·파손 부위·복원 단정 완화, 36별 연대). ② 그림 6을 §11로 이동·캡션 정정. ③ 각주 5건을 표준 문헌(Neugebauer & Sachs 1945, Robson 2002·2008, Fowler & Robson 1998 등)으로 보강. ④ 게이트 **23/23 PASS**(E-basis 21,269)·도해 3종 PASS. llm-wiki `178606e5`·`874ea1ed` push. **다음 = 도판 7종 승인 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-15T06:15+09:00) 이후:
+    · homepage master: HEAD 7bacfe0 / origin 7bacfe0 ·작업트리 변경 5 :: 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
+    · llm-wiki master: HEAD 874ea1ed / origin 874ea1ed ·작업트리 변경 3 :: 874ea1ed docs(HANDOVER): 2026-12-15 3차 — 수학 1-3 마무리 반영 / 178606e5 수학사 1-3 — DAV 대조·사실 정정 5건·각주 전거 보강·그림6 배치 (무진님 지시) / dcf153fe docs(HANDOVER): 2026-12-15 2차 — 판단-요청 잔여 검토 반영 / e9d74c03 판단-요청 잔여 검토 — 도판 등급 확정·최상급 6건·탈리 원리 재제작·각주 보강 (무진님 지시) / 78d79ff9 docs(HANDOVER): 2026-12-15 4차 세션 반영 — 심리 도해 재제작 68종 / 92ec4983 심리 도해 재제작 4차 — 남은 68종 완료 (무진님 지시)
+    · harness  main: HEAD c9dc831 / origin c9dc831 :: c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T06:15+09:00`** — **[원고] 판단-요청 잔여 검토 — 도판 등급 확정·최상급 6건·탈리 원리 재제작·각주 보강**: ① A2 수학 1-1 그림4 탈리 원리 48/36/28 재제작·verify PASS. ② B1 C? 18점 → 철학 17점 A 유지·심리 13화 1점 보류. ③ B2 B 304점 표본 20%(22점) → 전량 A 유지. ④ C1 17건 확정. ⑤ C2 최상급 6건 수정(철학 2·6·8, 심리 9·12·34; 게이트 22/22 PASS). ⑥ D2 니시 아마네 각주에 柳父章(1982) 추가. ⑦ D1 각주 표본 20건 감수 — 구체 5·일반 15건 → 보강 여부 판단 대기. llm-wiki `e9d74c03`·`dcf153fe` push.
   - [자동수집 · Git] 마지막 세션(2026-12-15T05:51+09:00) 이후:
     · homepage master: HEAD ea0cdf0 / origin ea0cdf0 ·작업트리 변경 5 :: ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
