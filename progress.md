@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T20:36+09:00`** — **[원고] D1 각주 B 분류 보강 2차 — 49건·5편(6~10화)**: 6화 5·7화 4·8화 7·9화 15·10화 18건 전부에 판본·권·부·절·아포리즘 보강(Locke·Berkeley·Hume·Kant·Gall·Combe·Flourens·Broca·Helmholtz·Wundt). 대상 5편 게이트 22/22 PASS. 대장·02 반영, llm-wiki `a7c5c598` push. **다음 = B 잔여 약 464건(11~45화).**
+  - [자동수집 · Git] 마지막 세션(2026-12-15T20:18+09:00) 이후:
+    · homepage master: HEAD b1e38aa / origin b1e38aa ·작업트리 변경 5 :: b1e38aa 진행 기록: 인계 갱신 (update-handover auto) / 279b0c4 진행 기록: 인계 갱신 (update-handover auto) / 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-han
+    · llm-wiki master: HEAD a7c5c598 / origin a7c5c598 ·작업트리 변경 1 :: a7c5c598 D1 각주 B 분류 보강 2차 — 49건·5편(6~10화) (무진님 지시) / a4cab94c D1 각주 B 분류 보강 1차 — 44건·4편(1~5화 검토) (무진님 지시) / eb6315e0 D1 각주 표준위치 보강 5차 — C 53건·13편, C 분류 전량 완료 (무진님 지시) / db5790fd D1 각주 표준위치 보강 4차 — C 18건·6편 (무진님 지시) / 269e8db8 D1 각주 표준위치 보강 3차 — C 25건·4편 (무진님 지시) / 36d7aeda D1 각주 표준위치 보강 2차 — C 69건·6편 (무진님 지시) / 937396d6 docs(HANDOVER): 2026-12-15 9차 — D1 각주 보강 1차 17건 반영 / 2f0e3af3 D1 각주 표준위치 보강 1차
+    · harness  main: HEAD 9726d5e / origin 9726d5e :: 9726d5e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 8a7c9a1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 7bf297d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f045486 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e5ad5eb docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a0cc804 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a053a78 do
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T20:18+09:00`** — **[원고] D1 각주 B 분류 보강 1차 — 44건·4편(1~5화 검토)**: 1화 4·3화 13·4화 15·5화 12건 수정, 2화 B 7건 전부 기존 위치 확인. 아리스토텔레스 Bekker·아우구스티누스·아퀴나스·데카르트 AT 권·스피노자·라이프니츠 §§ 및 2차 문헌 판본 보강. 대상 5편 게이트 22/22 PASS. 대장·02 반영, llm-wiki `a4cab94c` push. **다음 = B 잔여 약 513건(6~45화).**
   - [자동수집 · Git] 마지막 세션(2026-12-15T20:16+09:00) 이후:
     · homepage master: HEAD 279b0c4 / origin 279b0c4 ·작업트리 변경 5 :: 279b0c4 진행 기록: 인계 갱신 (update-handover auto) / 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-han
@@ -75,14 +83,6 @@
     · homepage master: HEAD 2bd843c / origin 2bd843c ·작업트리 변경 5 :: 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
     · llm-wiki master: HEAD 183498ab / origin 183498ab ·작업트리 변경 3 :: 183498ab 수학사 1-3·1-4 도판 7종 승인 반영 (무진님 승인) / 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOVER): 2026-12-15 4차 — 수학 1-4 초고·도판 반영 / 9cabe0a0 수학사 1-4 — 이집트: 나일강이 만든 측량과 분수 초고·도판 (무진님 지시) / 874ea1ed docs(HANDOVER): 2026-12-15 3차 — 수학 1-3 마무리 반영 / 178606e5 수학사 1-3 — DAV 대조·사실 정정 5건·각주 전거 보강·그림6 배치 (무진님 지시) / dcf153fe docs(HANDOVER): 2026-12-15 2차 — 판단-요청 잔여 검토 반영 / e9d74c03 판
     · harness  main: HEAD f9ed3e5 / origin f9ed3e5 :: f9ed3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-15T08:46+09:00`** — **[원고] 수학사 1-3 그림4 — ② 번호와 화살표 겹침 수정**: 세로 화살표를 ② 라벨 자리에서 위·아래 두 토막으로 끊어 라벨과 겹치지 않게 수정. verify-diagrams 3종 PASS, 720px 확인, llm-wiki `57a008ec` push.
-  - [자동수집 · Git] 마지막 세션(2026-12-15T06:36+09:00) 이후:
-    · homepage master: HEAD 71b9e79 / origin 71b9e79 ·작업트리 변경 5 :: 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
-    · llm-wiki master: HEAD 57a008ec / origin 57a008ec ·작업트리 변경 3 :: 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOVER): 2026-12-15 4차 — 수학 1-4 초고·도판 반영 / 9cabe0a0 수학사 1-4 — 이집트: 나일강이 만든 측량과 분수 초고·도판 (무진님 지시) / 874ea1ed docs(HANDOVER): 2026-12-15 3차 — 수학 1-3 마무리 반영 / 178606e5 수학사 1-3 — DAV 대조·사실 정정 5건·각주 전거 보강·그림6 배치 (무진님 지시) / dcf153fe docs(HANDOVER): 2026-12-15 2차 — 판단-요청 잔여 검토 반영 / e9d74c03 판단-요청 잔여 검토 — 도판 등급 확정·최상급 6건·탈리 원리 재제작·각주 보강
-    · harness  main: HEAD a77f489 / origin a77f489 :: a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
