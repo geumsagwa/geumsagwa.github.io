@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T20:01+09:00`** — **[원고] D1 각주 표준위치 보강 2~4차 — C 112건·16편**: 2차 69건(15·32·33·36·40·45화), 3차 25건(10·12·13·16화), 4차 18건(11·14·19~22화). Jung은 CW 권·장, Wundt는 SEP 섹션·판본·면수, 나머지는 학술지 권·쪽·판본·SE 권으로 보강. Wundt 각주 2 판본 오기(Logik III) 정정. 대상 16편 게이트 22/22 PASS. 대장·02 반영. llm-wiki `36d7aeda`·`269e8db8`·`db5790fd` push. **다음 = 남은 C 53건(37·34·44·23·24·38·41~43·30·39·18·25화).**
+  - [자동수집 · Git] 마지막 세션(2026-12-15T13:19+09:00) 이후:
+    · homepage master: HEAD a801a86 / origin a801a86 ·작업트리 변경 5 :: a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-han
+    · llm-wiki master: HEAD db5790fd / origin db5790fd ·작업트리 변경 1 :: db5790fd D1 각주 표준위치 보강 4차 — C 18건·6편 (무진님 지시) / 269e8db8 D1 각주 표준위치 보강 3차 — C 25건·4편 (무진님 지시) / 36d7aeda D1 각주 표준위치 보강 2차 — C 69건·6편 (무진님 지시) / 937396d6 docs(HANDOVER): 2026-12-15 9차 — D1 각주 보강 1차 17건 반영 / 2f0e3af3 D1 각주 표준위치 보강 1차 — C 17건·12편 (무진님 지시) / ce58d8d9 docs(HANDOVER): 2026-12-15 8차 — 심리 1~45·철학 1~29 재발행 완료 / 9159bc75 6권 65화 홉스테드 문화 차원 수치 현행 확정 (무진님 지시) / f80c161e docs(HANDOVER): 2026-12
+    · harness  main: HEAD f045486 / origin f045486 :: f045486 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e5ad5eb docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a0cc804 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a053a78 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f40d8db docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 44909c7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f9ed3e5 do
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T13:19+09:00`** — **[원고] D1 각주 표준위치 보강 1단계 1차 — C 17건·12편**: SEP 접속일·논문 권/쪽·단판본 판본/권수 보강, 이마고 창간 연도 1912년 정정. 대상 12편 게이트 22/22 PASS. 대장·02 반영, llm-wiki `2f0e3af3`·`937396d6` push. **다음 = 남은 C 약 164건(33·15·40·32·36·45화 우선).**
   - [자동수집 · Git] 마지막 세션(2026-12-15T09:34+09:00) 이후:
     · homepage master: HEAD a42cf2e / origin a42cf2e ·작업트리 변경 5 :: a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-han
@@ -83,14 +91,6 @@
     · homepage master: HEAD ea0cdf0 / origin ea0cdf0 ·작업트리 변경 5 :: ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
     · llm-wiki master: HEAD dcf153fe / origin dcf153fe ·작업트리 변경 3 :: dcf153fe docs(HANDOVER): 2026-12-15 2차 — 판단-요청 잔여 검토 반영 / e9d74c03 판단-요청 잔여 검토 — 도판 등급 확정·최상급 6건·탈리 원리 재제작·각주 보강 (무진님 지시) / 78d79ff9 docs(HANDOVER): 2026-12-15 4차 세션 반영 — 심리 도해 재제작 68종 / 92ec4983 심리 도해 재제작 4차 — 남은 68종 완료 (무진님 지시)
     · harness  main: HEAD 50f928b / origin 50f928b :: 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-15T05:51+09:00`** — **[원고] 심리 도해 재제작 4차 — 남은 68종 완료(누적 148점)**: ① 2권 18·19·22·26·27화 11종. ② 3권 36·38화 3종. ③ 4권 44·46화 3종. ④ 5권 48~60화 23종. ⑤ 6권 64~75화 28종. 시리즈 양식(1200×896, 제목 48·라벨 36·보조 28)으로 재설계, verify-diagrams **75/75 PASS**(신규 68 + 기존 7), 720px 육안 확인. 대장 완료 148점·남음 1점(1권 13화 인체측정 연구소 원도판 미확보 보류). llm-wiki `92ec4983`·`78d79ff9` push. **다음 = 13화 보류 판단, 미발행분·재발행 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-14T09:40+09:00) 이후:
-    · homepage master: HEAD 026252b / origin 026252b ·작업트리 변경 5 :: 026252b 자동: 카드뉴스 갱신 (2026-12-15) / d711ede 자동: 카드뉴스 갱신 (2026-12-14) / fdebb87 진행 기록: 인계 갱신 (update-handover auto) / 3cffe21 진행 기록: 인계 갱신 (update-handover auto) / a200f71 진행 기록: 인계 갱신 (update-handover auto)
-    · llm-wiki master: HEAD 78d79ff9 / origin 78d79ff9 ·작업트리 변경 1 :: 78d79ff9 docs(HANDOVER): 2026-12-15 4차 세션 반영 — 심리 도해 재제작 68종 / 92ec4983 심리 도해 재제작 4차 — 남은 68종 완료 (무진님 지시) / dbd91ebb docs(HANDOVER): 마지막 갱신 줄에 도해 재제작 29종 반영 / 697a857f docs(HANDOVER): 2026-12-14 3차 세션 반영 — 심리 도해 재제작 29종 (무진님 지시) / b46dce87 audit(psychology): 도해 재제작 대장 — 완료 80·남음 69 (무진님 지시) / 0f657dff 심리 도해 재제작 3차 — 2권 15·16·17화 7종 (무진님 지시) / e213a474 심리 도해 재제작 2차 — 1권 8·9·14화 8종 (무진님 지시) / b2f74c
-    · harness  main: HEAD f8d3c0d / origin f8d3c0d :: f8d3c0d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / d995b24 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9e4a291 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
