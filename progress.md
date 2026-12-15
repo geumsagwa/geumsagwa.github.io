@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T09:18+09:00`** — **[확정] 6권 65화 홉스테드 문화 차원 그래프 수치 현행 유지**: 그림3의 공개 표준 점수(미국·중국·독일·브라질 × 6차원)를 그대로 사용 확정(무진님). `6권_65화_02_검토내용.md` 기록, 파일 변경 없음. llm-wiki `9159bc75` push.
+  - [자동수집 · Git] 마지막 세션(2026-12-15T09:02+09:00) 이후:
+    · homepage master: HEAD df8b467 / origin df8b467 ·작업트리 변경 5 :: df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
+    · llm-wiki master: HEAD 9159bc75 / origin 9159bc75 ·작업트리 변경 3 :: 9159bc75 6권 65화 홉스테드 문화 차원 수치 현행 확정 (무진님 지시) / f80c161e docs(HANDOVER): 2026-12-15 6차 — D1 규약·분류 대장 반영 / 508f2d94 각주 전거 표준위치 규약·분류 대장 작성 — D1 단계적 보강 착수 (무진님 지시) / 0ac55eb8 docs(HANDOVER): 2026-12-15 5차 — 심리 1-13 무도판 확정 / cda8b093 심리 1-13 그림 3 무도판 확정 — 자리표시 삭제·그림 4→3 재번호 (무진님 지시) / 183498ab 수학사 1-3·1-4 도판 7종 승인 반영 (무진님 승인) / 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOV
+    · harness  main: HEAD a053a78 / origin a053a78 :: a053a78 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f40d8db docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 44909c7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f9ed3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 do
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T09:02+09:00`** — **[원고] D1 각주 표준위치 단계적 보강 착수 — 규약·분류 대장**: `audit/각주-전거-규약.md`(판본+장·절·표준 면수 우선), `audit/psychology/각주-전거-분류-대장.md`(심리 1~45화 각주 786건: A 48·B 557·C 181). 본문 수정은 다음 세션부터 우선순위(C) 화별 진행. llm-wiki `508f2d94`·`f80c161e` push.
   - [자동수집 · Git] 마지막 세션(2026-12-15T08:50+09:00) 이후:
     · homepage master: HEAD 0a883a5 / origin 0a883a5 ·작업트리 변경 5 :: 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
@@ -84,14 +92,6 @@
     · homepage master: HEAD a200f71 / origin a200f71 ·작업트리 변경 5 :: a200f71 진행 기록: 인계 갱신 (update-handover auto)
     · llm-wiki master: HEAD e609ba69 / origin 5d6df34e ·작업트리 변경 1 :: e609ba69 철학사 40~43·49~53·76~80화 도해 42종 — 폰트 48/36/28 변환 (무진님 지시) / b1421c9c 누락 도판 7점 보완 — 심리 58·69화, 철학 48화 참조명 정정 (무진님 지시) / feb65b57 철학사 5·6·9·10화 — 각주 위키 참조 108곳 정리 (무진님 지시) / 5d6df34e docs(HANDOVER): 2026-12-14 세션 반영 — 각주 679·DAV 14·도판 120·문체 17
     · harness  main: HEAD 9e4a291 / origin 9e4a291 :: 9e4a291 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-14T03:35+09:00`** — **세션 — 각주 1차 사료 679건·DAV 14건·도판 폰트 120종·도판 등급 561점·문체 17건·최종 게이트 77/77**: ① **각주**: 심리 1~45화 위키 인용 **679건**을 원전·권위 문헌으로 교체, 잔여 `_wp` 0. ② **DAV**: 철학 17~26·심리 1~45 기록 수정 잔여 **14건** 정정(철학 11·20·22·24, 심리 10·11·12·23·25), 철학 11~16·20·26의 `DAV n/n OK`를 캐시 키워드 확인으로 정정. ③ **도판 폰트 48/36/28**: 심리 48종·철학 64종(44~48·54·61~75)·수학 8종 **120종** 변환, `verify-diagrams --stamp` PASS·720px 확인, 라벨 겹침·오타 5건 조정. ④ **도판 등급**: 철학 1~39·심리 1~75·수학 1~3 **561점** 1차 자동 분류(A 346/B 197/C? 18). ⑤ **문체**: `audit/문체-기준.md` 수립, 후보 741건 스캔, 반사실·수사·최상급 **17건** 수정. ⑥ **검증**: 발행분 **77/77 게이트 PASS**, 수정 도해 227/236 PASS(FAIL 9는 미사용 영문 후보 이미지). ⑦ **판단 대기**: `audit/판단-요청.md` — 도판 폰트 잔여(심리 125점·철학 40~43·49~53·76~80), 등급 B/C? 검토, 문체 잔여, 철학 위키 참조 108곳, 도판 누락 8점, 재발행 범위. ⑧ **git**: llm-wiki master `9e2f88c4`→`a6a8b56d` push.
-  - [자동수집 · Git] 마지막 세션(2026-12-13T20:18+09:00) 이후:
-    · homepage master: HEAD d958199 / origin d958199 ·작업트리 변경 5 :: d958199 진행 기록: 인계 갱신 (update-handover auto) / bfb9a77 철학사 29화 발행 — 데카르트 ② (무진님 지시) / 64545be 철학사 28화 발행 — 데카르트 ① (무진님 지시) / 0622b1a feat(publish): 철학사 27화 발행 설정·카드 이미지 추가 / e66b785 자동: 카드뉴스 갱신 (2026-12-13)
-    · llm-wiki master: HEAD a6a8b56d / origin a6a8b56d ·작업트리 변경 1 :: a6a8b56d 심리 도해 4종 — 재생성 메타데이터 동기 (무진님 지시) / 4d3c4522 판단 요청 — 영문 후보 이미지 9점 기록 (무진님 지시) / 24c5047d 판단 요청 — 재발행 대기 범위 기록 (무진님 지시) / 5cb9596b 판단 요청 — 철학 위키 참조 108곳 기록 (무진님 지시) / 9add48a1 문체 후보 재스캔 — 수정 17건 반영 (무진님 지시) / a3790f6c 판단 요청 갱신 — 도판 폰트 변환 현황 (무진님 지시) / 329e6bfc 철학 도해 6종 — 폰트 48/36/28 변환 (무진님 지시) / 37f57da6 철학 도해 9종 — 폰트 48/36/28 변환·도판 누락 기록 (무진님 지시) / 33223ff9 철학 도해 49종 — 폰트 48/36/28 변환 (무진님
-    · harness  main: HEAD 62ef1c4 / origin 62ef1c4 :: 62ef1c4 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
