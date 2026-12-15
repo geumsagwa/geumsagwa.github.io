@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T09:34+09:00`** — **[발행] 심리 1~45화·철학 1~29화 재발행 완료**: `publish-series-episodes.mjs --update`로 74편 갱신(각주 1차 사료·DAV 수정·도해 변환·재제작 반영), 이미지 인라인 전편 처리·실패 0, essay.html?id=<id> **74/74 HTTP 200**. llm-wiki `ce58d8d9` push.
+  - [자동수집 · Git] 마지막 세션(2026-12-15T09:18+09:00) 이후:
+    · homepage master: HEAD 27bb664 / origin 27bb664 ·작업트리 변경 5 :: 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-han
+    · llm-wiki master: HEAD ce58d8d9 / origin ce58d8d9 ·작업트리 변경 3 :: ce58d8d9 docs(HANDOVER): 2026-12-15 8차 — 심리 1~45·철학 1~29 재발행 완료 / 9159bc75 6권 65화 홉스테드 문화 차원 수치 현행 확정 (무진님 지시) / f80c161e docs(HANDOVER): 2026-12-15 6차 — D1 규약·분류 대장 반영 / 508f2d94 각주 전거 표준위치 규약·분류 대장 작성 — D1 단계적 보강 착수 (무진님 지시) / 0ac55eb8 docs(HANDOVER): 2026-12-15 5차 — 심리 1-13 무도판 확정 / cda8b093 심리 1-13 그림 3 무도판 확정 — 자리표시 삭제·그림 4→3 재번호 (무진님 지시) / 183498ab 수학사 1-3·1-4 도판 7종 승인 반영 (무진님 승인) / 57a008ec
+    · harness  main: HEAD a0cc804 / origin a0cc804 :: a0cc804 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a053a78 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f40d8db docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 44909c7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f9ed3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df do
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T09:18+09:00`** — **[확정] 6권 65화 홉스테드 문화 차원 그래프 수치 현행 유지**: 그림3의 공개 표준 점수(미국·중국·독일·브라질 × 6차원)를 그대로 사용 확정(무진님). `6권_65화_02_검토내용.md` 기록, 파일 변경 없음. llm-wiki `9159bc75` push.
   - [자동수집 · Git] 마지막 세션(2026-12-15T09:02+09:00) 이후:
     · homepage master: HEAD df8b467 / origin df8b467 ·작업트리 변경 5 :: df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
