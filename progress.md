@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-15T21:39+09:00`** — **[원고] D1 각주 B 분류 보강 4~11차 — B 557건 전량 완료**: 15~18화 54 · 19~21화 52 · 22~25화 33 · 26~29화 47 · 30~33화 48 · 34~37화 52 · 38~41화 55 · 42~45화 48건 전부에 판본·권·쪽·SE 권·장 보강. 대상 31편 게이트 22/22 PASS. 대장·02 반영, llm-wiki `16537bc4` push. **C 181·B 557 = 심리학사 1~45화 각주 786건 표준위치 보강 완료.**
+  - [자동수집 · Git] 마지막 세션(2026-12-15T21:10+09:00) 이후:
+    · homepage master: HEAD a768c87 / origin a768c87 ·작업트리 변경 5 :: a768c87 진행 기록: 인계 갱신 (update-handover auto) / 095879d 진행 기록: 인계 갱신 (update-handover auto) / b1e38aa 진행 기록: 인계 갱신 (update-handover auto) / 279b0c4 진행 기록: 인계 갱신 (update-handover auto) / 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-han
+    · llm-wiki master: HEAD 16537bc4 / origin 16537bc4 ·작업트리 변경 1 :: 16537bc4 D1 각주 B 분류 보강 11차 — 48건·4편(42~45화), B 557건 전량 완료 (무진님 지시) / 3d884c5f D1 각주 B 분류 보강 10차 — 55건·4편(38~41화) (무진님 지시) / 6c308933 D1 각주 B 분류 보강 9차 — 52건·4편(34~37화) (무진님 지시) / 71e90a96 D1 각주 B 분류 보강 8차 — 48건·4편(30~33화) (무진님 지시) / 9c513e4e D1 7차 보강 기록 보완 — 28~29화 02·대장 반영 (무진님 지시) / b7895bba D1 각주 B 분류 보강 7차 — 47건·4편(26~29화) (무진님 지시) / 55c6bcff D1 각주 B 분류 보강 6차 — 33건·4편(22~25화) (무진님 지시) / 549108f
+    · harness  main: HEAD 7af88c6 / origin 7af88c6 :: 7af88c6 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 3480055 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 9726d5e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 8a7c9a1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 7bf297d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f045486 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e5ad5eb do
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-15T21:10+09:00`** — **[원고] D1 각주 B 분류 보강 3차 — 52건·4편(11~14화), 1권 B 완료**: 11화 13·12화 9·13화 13·14화 17건 전부에 Fechner·Weber·Ebbinghaus·Galton·Wundt 판본·권·쪽·전기 보강. 대상 4편 게이트 22/22 PASS. 대장·02 반영, llm-wiki `a423e313` push. **다음 = B 잔여 약 389건(15~45화).**
   - [자동수집 · Git] 마지막 세션(2026-12-15T20:36+09:00) 이후:
     · homepage master: HEAD 095879d / origin 095879d ·작업트리 변경 5 :: 095879d 진행 기록: 인계 갱신 (update-handover auto) / b1e38aa 진행 기록: 인계 갱신 (update-handover auto) / 279b0c4 진행 기록: 인계 갱신 (update-handover auto) / 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-han
@@ -75,14 +83,6 @@
     · homepage master: HEAD 0a883a5 / origin 0a883a5 ·작업트리 변경 5 :: 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
     · llm-wiki master: HEAD f80c161e / origin f80c161e ·작업트리 변경 3 :: f80c161e docs(HANDOVER): 2026-12-15 6차 — D1 규약·분류 대장 반영 / 508f2d94 각주 전거 표준위치 규약·분류 대장 작성 — D1 단계적 보강 착수 (무진님 지시) / 0ac55eb8 docs(HANDOVER): 2026-12-15 5차 — 심리 1-13 무도판 확정 / cda8b093 심리 1-13 그림 3 무도판 확정 — 자리표시 삭제·그림 4→3 재번호 (무진님 지시) / 183498ab 수학사 1-3·1-4 도판 7종 승인 반영 (무진님 승인) / 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOVER): 2026-12-15 4차 — 수학 1-4 초고·도판 반영 / 9cabe0a0
     · harness  main: HEAD f40d8db / origin f40d8db :: f40d8db docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 44909c7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f9ed3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b do
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-15T08:50+09:00`** — **[원고] 심리 1권 13화 무도판 확정**: 자리표시였던 인체측정 연구소 그림 3 삭제, 기존 그림 4(회귀·상관)를 그림 3으로 재번호·파일명 변경, placeholder 파일 삭제. 도판 3종, 게이트 23/23 PASS(E-basis 24,547), 대장 남음 0·도판 등급표 갱신, llm-wiki `cda8b093`·`0ac55eb8` push.
-  - [자동수집 · Git] 마지막 세션(2026-12-15T08:48+09:00) 이후:
-    · homepage master: HEAD f49ff63 / origin f49ff63 ·작업트리 변경 5 :: f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-handover auto) / 2998dfa 진행 기록: 인계 갱신 (update-handover auto) / 7bacfe0 진행 기록: 인계 갱신 (update-handover auto) / ea0cdf0 진행 기록: 인계 갱신 (update-handover auto) / 026252b 자동: 카드뉴스 갱신 (2026-12-15)
-    · llm-wiki master: HEAD 0ac55eb8 / origin 0ac55eb8 ·작업트리 변경 3 :: 0ac55eb8 docs(HANDOVER): 2026-12-15 5차 — 심리 1-13 무도판 확정 / cda8b093 심리 1-13 그림 3 무도판 확정 — 자리표시 삭제·그림 4→3 재번호 (무진님 지시) / 183498ab 수학사 1-3·1-4 도판 7종 승인 반영 (무진님 승인) / 57a008ec 수학사 1-3 그림4 — ② 번호 라벨 자리에서 화살표 끊음 (무진님 지시) / d97e3cfd docs(HANDOVER): 2026-12-15 4차 — 수학 1-4 초고·도판 반영 / 9cabe0a0 수학사 1-4 — 이집트: 나일강이 만든 측량과 분수 초고·도판 (무진님 지시) / 874ea1ed docs(HANDOVER): 2026-12-15 3차 — 수학 1-3 마무리 반영 / 178606e5 수학
-    · harness  main: HEAD 44909c7 / origin 44909c7 :: 44909c7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f9ed3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a77f489 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / df0f8df docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / c9dc831 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 50f928b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
