@@ -225,6 +225,13 @@ const SERIES_MAP = {
         excerpt: "1643년 5월, 스물네 살의 엘리자베스 공주가 데카르트에게 편지를 보냈다. 생각하는 실체가 어떻게 몸을 움직이는가. 그 질문은 그의 철학에서 가장 약한 곳을 찔렀다. 신을 증명하고 세계를 회복한 뒤에도 남은 정신과 몸의 간격 — 데카르트와 공주의 대화, 그리고 그 뒤 삼백 년의 심신 문제를 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-29-elisabeth.jpg",
       },
+      30: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_30화_01_홉스-만인의-만인에-대한-투쟁.md",
+        title: "제30화 홉스 — 만인의 만인에 대한 투쟁",
+        excerpt: "1588년 무적함대의 소문 속에서 태어난 홉스는 내전을 겪으며 '모든 사람에 대한 모든 사람의 전쟁'을 생각했다. 자연 상태·자연권·자연법·계약·주권·리바이어던을 거쳐, 국가는 어떻게 만들어지고 어디까지 복종해야 하는가를 묻는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-30-hobbes.jpg",
+      },
     },
   },
   psychology: {
