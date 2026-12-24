@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-24T21:24+09:00`** — **[확인] 인계 열람·세션 마무리만 수행, 원고·코드 변경 없음**: 인계(`F:\wiki\HANDOVER.md`·harness progress) 확인 결과 마지막 작업은 2026-12-20 철학 3권 31화(파스칼) 수정(게이트 23/23 PASS·E-basis 19,200, llm-wiki `9c4d0936` push). 이번 세션은 변경 없이 인계만 갱신. **다음 = 미발행분(철학 62~80, 수학 1-1~1-4, 심리 46~75) 발행 지시 대기 · 반영된 발행분 `--update` 재발행 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-20T21:11+09:00) 이후:
+    · homepage master: HEAD 81db402 / origin 81db402 ·작업트리 변경 5 :: 81db402 자동: 카드뉴스 갱신 (2026-12-24) / d93522d 자동: 카드뉴스 갱신 (2026-12-22) / fa86fb5 진행 기록: 인계 갱신 (update-handover auto) / 891be9c 자동: 카드뉴스 갱신 (2026-12-20)
+    · llm-wiki master: HEAD 9c4d0936 / origin 9c4d0936 ·작업트리 변경 1 :: 9c4d0936 철학 3권 31화 파스칼 — 관직 매매 합법성 각주 신설·매각 연도 1634년으로 정정 (무진님 지시) / ffc605bc 철학 3권 31화 파스칼 — 『원론』 문장을 「2천 년 가까이 … 쓰여온 책이었다」로 (무진님 지시) / e7a61dae 철학 3권 31화 파스칼 — 「붙여 가고,」를 「붙이고」로 (무진님 지시) / 023c813e 철학 3권 31화 파스칼 — 「억지로 넣으면」을 「억지로 가르치면」으로 (무진님 지시)
+    · harness  main: HEAD d92bcc6 / origin d92bcc6 :: d92bcc6 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-20T21:11+09:00`** — **[원고] 철학 3권 31화(파스칼) 문장 수정 3건 + 관직 매매 합법성 각주 신설·매각 연도 1634년 정정**: ① **문장 수정** — 「억지로 넣으면」→「억지로 가르치면」, 「붙여 가고,」→「붙이고」, 『원론』 문장 「2천 년 가까이 … 쓰여온 책이었다」로. ② **각주 [^2] 신설** — 1604년 포렛 칙령(1/60 연간세·유상 사임)과 1620년 이후 9년 단위 갱신으로 관직 매매 합법성 근거 명시, 에티엔 파스칼의 1624년 구입·1634년 친동생 블레즈에게 매각(라퓌마 1963, 660~661쪽; 무니에 1971; BnF 연표). ③ **본문 연도 정정** — 1631년 이사 / 3년 뒤(1634년) 매각. 기존 각주 2~25는 3~26으로 재번호(각주 26). ④ **검증** — 게이트 **23/23 PASS** · E-basis 19,200. ⑤ **git** — llm-wiki `569082f2`→`9c4d0936` push. **다음 = 미발행분 발행 지시 대기 · 반영된 발행분 `--update` 재발행 지시 대기 · 31화 수정 지속 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-19T20:50+09:00) 이후:
     · homepage master: HEAD 891be9c / origin 891be9c ·작업트리 변경 5 :: 891be9c 자동: 카드뉴스 갱신 (2026-12-20) / ef9a176 진행 기록: 인계 갱신 (update-handover auto) / c895200 진행 기록: 확정·상태 변경 절 현행화 — 발행 현황·미발행·수학사 1-4·D1 완료 반영 / c18d473 진행 기록: 다음 작업 목록 정리 — 해소된 1-13 도판·수학 1-3 항목 제거 / 38ee7d7 자동: 카드뉴스 갱신 (2026-12-19)
@@ -67,14 +75,6 @@
     · homepage master: HEAD 279b0c4 / origin 279b0c4 ·작업트리 변경 5 :: 279b0c4 진행 기록: 인계 갱신 (update-handover auto) / 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-han
     · llm-wiki master: HEAD a4cab94c / origin a4cab94c ·작업트리 변경 1 :: a4cab94c D1 각주 B 분류 보강 1차 — 44건·4편(1~5화 검토) (무진님 지시) / eb6315e0 D1 각주 표준위치 보강 5차 — C 53건·13편, C 분류 전량 완료 (무진님 지시) / db5790fd D1 각주 표준위치 보강 4차 — C 18건·6편 (무진님 지시) / 269e8db8 D1 각주 표준위치 보강 3차 — C 25건·4편 (무진님 지시) / 36d7aeda D1 각주 표준위치 보강 2차 — C 69건·6편 (무진님 지시) / 937396d6 docs(HANDOVER): 2026-12-15 9차 — D1 각주 보강 1차 17건 반영 / 2f0e3af3 D1 각주 표준위치 보강 1차 — C 17건·12편 (무진님 지시) / ce58d8d9 docs(HANDOVER): 2026
     · harness  main: HEAD 8a7c9a1 / origin 8a7c9a1 :: 8a7c9a1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 7bf297d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f045486 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e5ad5eb docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a0cc804 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a053a78 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f40d8db do
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-15T20:16+09:00`** — **[원고] D1 각주 표준위치 보강 5차 — 남은 C 53건·13편, C 분류 전량 완료**: 18화 1·23화 5·24화 4·25화 1·30화 3·34화 6·37화 8·38화 4·39화 3·41화 4·42화 4·43화 4·44화 6건. Fernberger(1931) 장·쪽, Eysenck(1952) JCP 16: 319~324, Woll & Schönbrodt(2020) 25(1): 51~72, Adler·Freud SE·Jung CW 4, Watson(1913·1930), Pavlov(1897·1927), Harris(1979)·Belmont(1979), Skinner(1953·1974) 등 판본·권·쪽 보강. 대상 13편 게이트 22/22 PASS. 대장에 C 전량 완료 기록, 02 반영, llm-wiki `eb6315e0` push. **다음 = B 분류(저작명만 557건) 표준위치 보강 단계.**
-  - [자동수집 · Git] 마지막 세션(2026-12-15T20:01+09:00) 이후:
-    · homepage master: HEAD 4da6203 / origin 4da6203 ·작업트리 변경 5 :: 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-handover auto) / 71b9e79 진행 기록: 인계 갱신 (update-han
-    · llm-wiki master: HEAD eb6315e0 / origin eb6315e0 ·작업트리 변경 1 :: eb6315e0 D1 각주 표준위치 보강 5차 — C 53건·13편, C 분류 전량 완료 (무진님 지시) / db5790fd D1 각주 표준위치 보강 4차 — C 18건·6편 (무진님 지시) / 269e8db8 D1 각주 표준위치 보강 3차 — C 25건·4편 (무진님 지시) / 36d7aeda D1 각주 표준위치 보강 2차 — C 69건·6편 (무진님 지시) / 937396d6 docs(HANDOVER): 2026-12-15 9차 — D1 각주 보강 1차 17건 반영 / 2f0e3af3 D1 각주 표준위치 보강 1차 — C 17건·12편 (무진님 지시) / ce58d8d9 docs(HANDOVER): 2026-12-15 8차 — 심리 1~45·철학 1~29 재발행 완료 / 9159bc75 6권 65화 홉스
-    · harness  main: HEAD 7bf297d / origin 7bf297d :: 7bf297d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f045486 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e5ad5eb docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a0cc804 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a053a78 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f40d8db docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 44909c7 do
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
