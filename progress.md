@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-27T17:18+09:00`** — **[원고·발행] 철학 3권 31화(파스칼) 수정본-2 정식 편입·전체 재검증·홈페이지 발행(id=88)**: ① **편입** — 기존 정식본을 백업(`ws_tmp/ph31-video/3권_31화_01_backup_20261227.md`)으로 보관하고 수정본-2를 정식 파일(`3권_31화_01_파스칼-생각하는-갈대.md`)로 반영. ② **검증** — `gate_common.py --eb-min 18880 --eb-max 19520` **23/23 PASS**(E-basis 19,204) · 도해 4종 `verify-diagrams --stamp` PASS. ③ **발행** — 홈페이지 essay **id=88** 발행(이미지 8/8 인라인)·카드 `philosophy-31-pascal.jpg` 생성, `essay.html?id=88`·카드 URL **HTTP 200**. ④ **git** — llm-wiki `18fc3990` push · homepage `6e8d61c` push. **다음 = 무진님 지시 대기(미발행분 발행·31화 추가 수정).**
+  - [자동수집 · Git] 마지막 세션(2026-12-24T21:24+09:00) 이후:
+    · homepage master: HEAD 6e8d61c / origin 6e8d61c ·작업트리 변경 5 :: 6e8d61c 철학사 31화(파스칼) 발행 매핑·카드 이미지 추가 — id 88 / 701e1fb 자동: 카드뉴스 갱신 (2026-12-25) / 3d40886 진행 기록: 인계 갱신 (update-handover auto) / 81db402 자동: 카드뉴스 갱신 (2026-12-24)
+    · llm-wiki master: HEAD 18fc3990 / origin 18fc3990 ·작업트리 변경 1 :: 18fc3990 철학 3권 31화 파스칼 — 수정본-2를 정식본으로 편입, 게이트 23/23 PASS (무진님 지시)
+    · harness  main: HEAD 05b7427 / origin 05b7427 :: 05b7427 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-24T21:24+09:00`** — **[확인] 인계 열람·세션 마무리만 수행, 원고·코드 변경 없음**: 인계(`F:\wiki\HANDOVER.md`·harness progress) 확인 결과 마지막 작업은 2026-12-20 철학 3권 31화(파스칼) 수정(게이트 23/23 PASS·E-basis 19,200, llm-wiki `9c4d0936` push). 이번 세션은 변경 없이 인계만 갱신. **다음 = 미발행분(철학 62~80, 수학 1-1~1-4, 심리 46~75) 발행 지시 대기 · 반영된 발행분 `--update` 재발행 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-20T21:11+09:00) 이후:
     · homepage master: HEAD 81db402 / origin 81db402 ·작업트리 변경 5 :: 81db402 자동: 카드뉴스 갱신 (2026-12-24) / d93522d 자동: 카드뉴스 갱신 (2026-12-22) / fa86fb5 진행 기록: 인계 갱신 (update-handover auto) / 891be9c 자동: 카드뉴스 갱신 (2026-12-20)
@@ -67,14 +75,6 @@
     · homepage master: HEAD b1e38aa / origin b1e38aa ·작업트리 변경 5 :: b1e38aa 진행 기록: 인계 갱신 (update-handover auto) / 279b0c4 진행 기록: 인계 갱신 (update-handover auto) / 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-han
     · llm-wiki master: HEAD a7c5c598 / origin a7c5c598 ·작업트리 변경 1 :: a7c5c598 D1 각주 B 분류 보강 2차 — 49건·5편(6~10화) (무진님 지시) / a4cab94c D1 각주 B 분류 보강 1차 — 44건·4편(1~5화 검토) (무진님 지시) / eb6315e0 D1 각주 표준위치 보강 5차 — C 53건·13편, C 분류 전량 완료 (무진님 지시) / db5790fd D1 각주 표준위치 보강 4차 — C 18건·6편 (무진님 지시) / 269e8db8 D1 각주 표준위치 보강 3차 — C 25건·4편 (무진님 지시) / 36d7aeda D1 각주 표준위치 보강 2차 — C 69건·6편 (무진님 지시) / 937396d6 docs(HANDOVER): 2026-12-15 9차 — D1 각주 보강 1차 17건 반영 / 2f0e3af3 D1 각주 표준위치 보강 1차
     · harness  main: HEAD 9726d5e / origin 9726d5e :: 9726d5e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 8a7c9a1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 7bf297d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f045486 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e5ad5eb docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a0cc804 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a053a78 do
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-15T20:18+09:00`** — **[원고] D1 각주 B 분류 보강 1차 — 44건·4편(1~5화 검토)**: 1화 4·3화 13·4화 15·5화 12건 수정, 2화 B 7건 전부 기존 위치 확인. 아리스토텔레스 Bekker·아우구스티누스·아퀴나스·데카르트 AT 권·스피노자·라이프니츠 §§ 및 2차 문헌 판본 보강. 대상 5편 게이트 22/22 PASS. 대장·02 반영, llm-wiki `a4cab94c` push. **다음 = B 잔여 약 513건(6~45화).**
-  - [자동수집 · Git] 마지막 세션(2026-12-15T20:16+09:00) 이후:
-    · homepage master: HEAD 279b0c4 / origin 279b0c4 ·작업트리 변경 5 :: 279b0c4 진행 기록: 인계 갱신 (update-handover auto) / 4da6203 진행 기록: 인계 갱신 (update-handover auto) / a801a86 진행 기록: 인계 갱신 (update-handover auto) / a42cf2e 진행 기록: 인계 갱신 (update-handover auto) / 27bb664 진행 기록: 인계 갱신 (update-handover auto) / df8b467 진행 기록: 인계 갱신 (update-handover auto) / 0a883a5 진행 기록: 인계 갱신 (update-handover auto) / f49ff63 진행 기록: 인계 갱신 (update-handover auto) / 2bd843c 진행 기록: 인계 갱신 (update-han
-    · llm-wiki master: HEAD a4cab94c / origin a4cab94c ·작업트리 변경 1 :: a4cab94c D1 각주 B 분류 보강 1차 — 44건·4편(1~5화 검토) (무진님 지시) / eb6315e0 D1 각주 표준위치 보강 5차 — C 53건·13편, C 분류 전량 완료 (무진님 지시) / db5790fd D1 각주 표준위치 보강 4차 — C 18건·6편 (무진님 지시) / 269e8db8 D1 각주 표준위치 보강 3차 — C 25건·4편 (무진님 지시) / 36d7aeda D1 각주 표준위치 보강 2차 — C 69건·6편 (무진님 지시) / 937396d6 docs(HANDOVER): 2026-12-15 9차 — D1 각주 보강 1차 17건 반영 / 2f0e3af3 D1 각주 표준위치 보강 1차 — C 17건·12편 (무진님 지시) / ce58d8d9 docs(HANDOVER): 2026
-    · harness  main: HEAD 8a7c9a1 / origin 8a7c9a1 :: 8a7c9a1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 7bf297d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f045486 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / e5ad5eb docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a0cc804 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / a053a78 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / f40d8db do
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
