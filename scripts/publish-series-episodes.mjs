@@ -232,6 +232,13 @@ const SERIES_MAP = {
         excerpt: "1588년 무적함대의 소문 속에서 태어난 홉스는 내전을 겪으며 '모든 사람에 대한 모든 사람의 전쟁'을 생각했다. 자연 상태·자연권·자연법·계약·주권·리바이어던을 거쳐, 국가는 어떻게 만들어지고 어디까지 복종해야 하는가를 묻는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-30-hobbes.jpg",
       },
+      31: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_31화_01_파스칼-생각하는-갈대.md",
+        title: "제31화 파스칼 — 생각하는 갈대",
+        excerpt: "1662년 8월 19일 서른아홉 살에 세상을 떠난 파스칼의 외투 안감에서 '불'이라는 한 글자로 시작하는 양피지가 나왔다. 파스칼린·진공 실험·확률·『팡세』까지, 이성의 한계를 고백한 사람의 삶을 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-31-pascal.jpg",
+      },
     },
   },
   psychology: {
