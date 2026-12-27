@@ -239,6 +239,13 @@ const SERIES_MAP = {
         excerpt: "1662년 8월 19일 서른아홉 살에 세상을 떠난 파스칼의 외투 안감에서 '불'이라는 한 글자로 시작하는 양피지가 나왔다. 파스칼린·진공 실험·확률·『팡세』까지, 이성의 한계를 고백한 사람의 삶을 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-31-pascal.jpg",
       },
+      32: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_32화_01_스피노자-신-즉-자연.md",
+        title: "제32화 스피노자 — 신, 즉 자연",
+        excerpt: "1656년 7월 27일, 암스테르담 회당에서 스물세 살 청년의 이름이 선고문에 올랐다. 신을 자연이라 부른 사람, 『에티카』를 기하학처럼 증명하고 『신학 정치 논고』로 성서와 국가를 물은 사람 — 파문에서 자유의 재정의까지, 스피노자의 한 줄기를 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-32-spinoza.jpg",
+      },
     },
   },
   psychology: {
