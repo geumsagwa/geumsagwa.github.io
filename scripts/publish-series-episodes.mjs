@@ -246,6 +246,13 @@ const SERIES_MAP = {
         excerpt: "1656년 7월 27일, 암스테르담 회당에서 스물세 살 청년의 이름이 선고문에 올랐다. 신을 자연이라 부른 사람, 『에티카』를 기하학처럼 증명하고 『신학 정치 논고』로 성서와 국가를 물은 사람 — 파문에서 자유의 재정의까지, 스피노자의 한 줄기를 좇는다.",
         card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-32-spinoza.jpg",
       },
+      33: {
+        dir: "F:/wiki/manuscripts/philosophy/volume3",
+        file: "3권_33화_01_라이프니츠-최선의-세계.md",
+        title: "제33화 라이프니츠 — 최선의 세계",
+        excerpt: "1716년 11월, 하노버의 작은 교회에서 장례식을 치른 사람은 일흔 살의 철학자 라이프니츠였다. 그가 남긴 '이 세계는 신이 만들 수 있는 가장 좋은 세계'라는 문장은 훗날 볼테르의 조롱거리가 되었다. 모나드와 두 개의 시계, 가능한 세계와 『변신론』, 뉴턴과의 미적분 논쟁까지 — 최선의 세계를 끝까지 밀어붙인 사람의 삶과 생각을 좇는다.",
+        card_image_url: "https://geumsagwa.github.io/Images/cards/philosophy-33-leibniz.jpg",
+      },
     },
   },
   psychology: {
