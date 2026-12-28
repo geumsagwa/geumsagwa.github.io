@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-28T21:08+09:00`** — **[원고·발행] 철학 3권 33화(라이프니츠) 전체 재검증·홈페이지 발행(id=90)**: ① 재검증 — `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**(E-basis 21,875·도판 7/캡션 7·교차 링크 3) · DAV `_dav33.py` 패턴 갱신 후 **103 OK/0 BAD** · 도해 3종 `verify-diagrams --stamp` PASS · 잔여 표기 0 · 이미지 7종 존재. ② 발행 — `publish-series-episodes.mjs philosophy 33` → essay **id=90** · 카드 `philosophy-33-leibniz.jpg`(그림 1 초상 800×1060 크롭) 생성, `essay.html?id=90`·카드 **HTTP 200**. ③ git — llm-wiki `d3e01e26` · homepage `4632fa7` push. **다음 = 미발행분(철학 62~80, 수학 1-1~1-4, 심리 46~75) 발행 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-28T21:00+09:00) 이후:
+    · homepage master: HEAD 4632fa7 / origin 4632fa7 ·작업트리 변경 5 :: 4632fa7 철학사 33화(라이프니츠) 발행 매핑·카드 이미지 추가 — id 90 / 017cb0f 진행 기록: 인계 갱신 (update-handover auto) / ef09824 진행 기록: 인계 갱신 (update-handover auto) / 2bcd33c 진행 기록: 인계 갱신 (update-handover auto) / fddd480 진행 기록: 인계 갱신 (update-handover auto) / b125e86 진행 기록: 인계 갱신 (update-handover auto) / e796509 진행 기록: 인계 갱신 (update-handover auto) / 38b6307 진행 기록: 인계 갱신 (update-handover auto) / 5a75382 자동: 카드뉴스 갱신 (2026-12-
+    · llm-wiki master: HEAD d3e01e26 / origin d3e01e26 ·작업트리 변경 1 :: d3e01e26 철학 3권 33화 라이프니츠 — 전체 재검증(게이트 23/23·DAV 103/103·도해 3/3) 및 홈페이지 발행 기록(id=90) (무진님 지시) / e5b6e3d0 철학 3권 33화 라이프니츠 — 「예의 바랐으며」를 「예의 바르며」로 시제 통일 (무진님 지시) / f5b01811 철학 3권 33화 라이프니츠 — 「유럽을 큰 충격이 덮쳤다」를 「큰 충격이 유럽을 덮쳤다」로 (무진님 지시) / cb738b15 철학 3권 33화 라이프니츠 — 통각 한 줄 설명 추가 (무진님 지시) / cea8630c 철학 3권 33화 라이프니츠 — 「이런 작은 지각을 '작은 지각'이라고」를 「이것을 '작은 지각'이라고」로 (무진님 지시) / 8e6988dc 철학 3권 33화 라이프니츠 — 역경 표기·겹낫표·
+    · harness  main: HEAD 866b3e5 / origin 866b3e5 :: 866b3e5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 74e7471 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 45a0100 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / ccabe01 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 941e7f1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / b0eb1d7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / beab14e do
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-28T21:00+09:00`** — **[원고] 철학 3권 33화(라이프니츠) §11 문장 시제 통일**: 「성격은 상냥하고 예의 바랐으며」 → 「성격은 상냥하고 예의 바르며」(무진님 지시). 검증 `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**(E-basis 21,875), 02 기록. git llm-wiki `e5b6e3d0` push. **다음 = 무진님 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-28T20:52+09:00) 이후:
     · homepage master: HEAD ef09824 / origin ef09824 ·작업트리 변경 5 :: ef09824 진행 기록: 인계 갱신 (update-handover auto) / 2bcd33c 진행 기록: 인계 갱신 (update-handover auto) / fddd480 진행 기록: 인계 갱신 (update-handover auto) / b125e86 진행 기록: 인계 갱신 (update-handover auto) / e796509 진행 기록: 인계 갱신 (update-handover auto) / 38b6307 진행 기록: 인계 갱신 (update-handover auto) / 5a75382 자동: 카드뉴스 갱신 (2026-12-28)
@@ -83,14 +91,6 @@
     · homepage master: HEAD 6e8d61c / origin 6e8d61c ·작업트리 변경 5 :: 6e8d61c 철학사 31화(파스칼) 발행 매핑·카드 이미지 추가 — id 88 / 701e1fb 자동: 카드뉴스 갱신 (2026-12-25) / 3d40886 진행 기록: 인계 갱신 (update-handover auto) / 81db402 자동: 카드뉴스 갱신 (2026-12-24)
     · llm-wiki master: HEAD 18fc3990 / origin 18fc3990 ·작업트리 변경 1 :: 18fc3990 철학 3권 31화 파스칼 — 수정본-2를 정식본으로 편입, 게이트 23/23 PASS (무진님 지시)
     · harness  main: HEAD 05b7427 / origin 05b7427 :: 05b7427 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-24T21:24+09:00`** — **[확인] 인계 열람·세션 마무리만 수행, 원고·코드 변경 없음**: 인계(`F:\wiki\HANDOVER.md`·harness progress) 확인 결과 마지막 작업은 2026-12-20 철학 3권 31화(파스칼) 수정(게이트 23/23 PASS·E-basis 19,200, llm-wiki `9c4d0936` push). 이번 세션은 변경 없이 인계만 갱신. **다음 = 미발행분(철학 62~80, 수학 1-1~1-4, 심리 46~75) 발행 지시 대기 · 반영된 발행분 `--update` 재발행 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-20T21:11+09:00) 이후:
-    · homepage master: HEAD 81db402 / origin 81db402 ·작업트리 변경 5 :: 81db402 자동: 카드뉴스 갱신 (2026-12-24) / d93522d 자동: 카드뉴스 갱신 (2026-12-22) / fa86fb5 진행 기록: 인계 갱신 (update-handover auto) / 891be9c 자동: 카드뉴스 갱신 (2026-12-20)
-    · llm-wiki master: HEAD 9c4d0936 / origin 9c4d0936 ·작업트리 변경 1 :: 9c4d0936 철학 3권 31화 파스칼 — 관직 매매 합법성 각주 신설·매각 연도 1634년으로 정정 (무진님 지시) / ffc605bc 철학 3권 31화 파스칼 — 『원론』 문장을 「2천 년 가까이 … 쓰여온 책이었다」로 (무진님 지시) / e7a61dae 철학 3권 31화 파스칼 — 「붙여 가고,」를 「붙이고」로 (무진님 지시) / 023c813e 철학 3권 31화 파스칼 — 「억지로 넣으면」을 「억지로 가르치면」으로 (무진님 지시)
-    · harness  main: HEAD d92bcc6 / origin d92bcc6 :: d92bcc6 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
