@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-28T20:52+09:00`** — **[원고] 철학 3권 33화(라이프니츠) §10 문장 어순 수정**: 「라이프니츠가 죽고 사십 년 뒤, 유럽을 큰 충격이 덮쳤다.」 → 「…큰 충격이 유럽을 덮쳤다.」(무진님 지시). 검증 `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**(E-basis 21,876), 02 기록. git llm-wiki `f5b01811` push. **다음 = 무진님 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-28T20:24+09:00) 이후:
+    · homepage master: HEAD 2bcd33c / origin 2bcd33c ·작업트리 변경 5 :: 2bcd33c 진행 기록: 인계 갱신 (update-handover auto) / fddd480 진행 기록: 인계 갱신 (update-handover auto) / b125e86 진행 기록: 인계 갱신 (update-handover auto) / e796509 진행 기록: 인계 갱신 (update-handover auto) / 38b6307 진행 기록: 인계 갱신 (update-handover auto) / 5a75382 자동: 카드뉴스 갱신 (2026-12-28)
+    · llm-wiki master: HEAD f5b01811 / origin f5b01811 ·작업트리 변경 1 :: f5b01811 철학 3권 33화 라이프니츠 — 「유럽을 큰 충격이 덮쳤다」를 「큰 충격이 유럽을 덮쳤다」로 (무진님 지시) / cb738b15 철학 3권 33화 라이프니츠 — 통각 한 줄 설명 추가 (무진님 지시) / cea8630c 철학 3권 33화 라이프니츠 — 「이런 작은 지각을 '작은 지각'이라고」를 「이것을 '작은 지각'이라고」로 (무진님 지시) / 8e6988dc 철학 3권 33화 라이프니츠 — 역경 표기·겹낫표·띄어쓰기·필연적 존재·인명 표기·고유명사 완화 (무진님 지시) / d65a48bc 철학 3권 33화 라이프니츠 — 『변신론』 「유일한 철학 책」을 「유일한 본격적인 철학 단행본」으로 완화 (무진님 지시) / 31acafd9 철학 3권 33화 라이프니츠 — 신정론 코너에 「본문에서 본 『
+    · harness  main: HEAD 45a0100 / origin 45a0100 :: 45a0100 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / ccabe01 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 941e7f1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / b0eb1d7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / beab14e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-28T20:24+09:00`** — **[원고] 철학 3권 33화(라이프니츠) §6 「통각」 한 줄 설명 추가**: 「통각(統覺)이라는 말은 '아울러 깨닫는다'는 뜻으로, 겪고 있는 자신을 함께 알아차리는 일을 가리킨다.」 삽입(무진님 지시). 검증 `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**(E-basis 21,876), 02 기록. git llm-wiki `cb738b15` push. **다음 = 무진님 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-28T20:20+09:00) 이후:
     · homepage master: HEAD fddd480 / origin fddd480 ·작업트리 변경 5 :: fddd480 진행 기록: 인계 갱신 (update-handover auto) / b125e86 진행 기록: 인계 갱신 (update-handover auto) / e796509 진행 기록: 인계 갱신 (update-handover auto) / 38b6307 진행 기록: 인계 갱신 (update-handover auto) / 5a75382 자동: 카드뉴스 갱신 (2026-12-28)
@@ -83,14 +91,6 @@
     · homepage master: HEAD 891be9c / origin 891be9c ·작업트리 변경 5 :: 891be9c 자동: 카드뉴스 갱신 (2026-12-20) / ef9a176 진행 기록: 인계 갱신 (update-handover auto) / c895200 진행 기록: 확정·상태 변경 절 현행화 — 발행 현황·미발행·수학사 1-4·D1 완료 반영 / c18d473 진행 기록: 다음 작업 목록 정리 — 해소된 1-13 도판·수학 1-3 항목 제거 / 38ee7d7 자동: 카드뉴스 갱신 (2026-12-19)
     · llm-wiki master: HEAD 9c4d0936 / origin 9c4d0936 ·작업트리 변경 1 :: 9c4d0936 철학 3권 31화 파스칼 — 관직 매매 합법성 각주 신설·매각 연도 1634년으로 정정 (무진님 지시) / ffc605bc 철학 3권 31화 파스칼 — 『원론』 문장을 「2천 년 가까이 … 쓰여온 책이었다」로 (무진님 지시) / e7a61dae 철학 3권 31화 파스칼 — 「붙여 가고,」를 「붙이고」로 (무진님 지시) / 023c813e 철학 3권 31화 파스칼 — 「억지로 넣으면」을 「억지로 가르치면」으로 (무진님 지시) / 569082f2 docs(HANDOVER): 2026-12-19 — 31화 파스칼 재집필·raw 159편 선독·지혜의 조각 65편 인제스트 / bc191af2 ingest: 지혜의 조각 유튜브 채널 스크립트 65편 추출·위키 인제스트 (개념 772·출처 65) / 4c
     · harness  main: HEAD b28bf1d / origin b28bf1d :: b28bf1d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 207d423 docs(desktop-handoff): 확정·상태 변경 절 현행화 — 발행 현황·미발행·수학사 1-4·D1 완료 반영 / de7a735 docs(desktop-handoff): 다음 작업 목록 정리 — 해소된 1-13 도판·수학 1-3 항목 제거
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-19T20:50+09:00`** — **[원고·자료] 철학 3권 31화(파스칼) 전체 재집필 + raw 유튜브 스크립트 전 159편 선독·반영 + 지혜의 조각 채널 65편 인제스트**: ① **31화** — 도량형·리브르 병기, 그림6 좌측 원 순서 수정(왼쪽으로 갈수록 작게), 영상(UenHMUCx4BE) 분석해 중학생 눈높이로 전체 재집필, raw 파스칼 스크립트 3편 추가 반영, 게이트 PASS(23/23·E-basis 19,191). ② **raw 선독** — raw 유튜브 688편↔원고 대응표(`audit/집필자료/raw-유튜브-화별-대응표.md`) 작성, 미발행 53편(32 반영·21 없음)과 발행분 106행(79 반영·27 없음) 선독·반영, 전 화 02 기록·게이트 PASS, 진행표(`미발행-선독-진행표.md`·`발행분-선독-진행표.md`)·하트비트(`선독-하트비트.md`) 갱신. ③ **절차** — 통합집필지침 §4에 raw→wiki/sources→wiki/concepts→외부 자료 순서 신설. ④ **지혜의 조각** — 채널 영상 65편 자막 추출해 raw 저장(389,482단어), 65/65 인제스트(개념 772·출처 65). ⑤ **git** — llm-wiki `4d4a2e04`→`bc191af2` push · homepage `c895200` · harness `207d423`. **다음 = 미발행분(철학 62~80, 수학 1-1~1-4, 심리 46~75) 발행 지시 대기 · 반영된 발행분 `--update` 재발행 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-18T16:02+09:00) 이후:
-    · homepage master: HEAD c895200 / origin c895200 ·작업트리 변경 5 :: c895200 진행 기록: 확정·상태 변경 절 현행화 — 발행 현황·미발행·수학사 1-4·D1 완료 반영 / c18d473 진행 기록: 다음 작업 목록 정리 — 해소된 1-13 도판·수학 1-3 항목 제거 / 38ee7d7 자동: 카드뉴스 갱신 (2026-12-19) / ca65d4d 진행 기록: 인계 갱신 (update-handover auto) / 2295be4 철학사 30화(홉스) 발행 매핑·카드 이미지 추가 — id 87 / 6b074e7 자동: 카드뉴스 갱신 (2026-12-18)
-    · llm-wiki master: HEAD bc191af2 / origin bc191af2 ·작업트리 변경 1 :: bc191af2 ingest: 지혜의 조각 유튜브 채널 스크립트 65편 추출·위키 인제스트 (개념 772·출처 65) / 4c5e9cd6 docs(audit): 발행분 선독 진행표·하트비트 최종 갱신 — 106/106화 완료 / 59ad41df 철학 2·3권 16~30화 — 발행분 raw 유튜브 스크립트 선독·반영 (무진님 지시) / 157323bb docs(audit): 발행분 선독 진행표·하트비트 갱신 — 91/106화 완료 / 66bdda1f 철학 3·4권 32~45화 — 발행분 raw 유튜브 스크립트 선독·반영 (무진님 지시) / 98af057c 철학 1·2권 1~15화 — 발행분 raw 유튜브 스크립트 선독·반영 (무진님 지시) / 971aeacd docs(audit): 발행분 선독 진행표·하트비트
-    · harness  main: HEAD 207d423 / origin 207d423 :: 207d423 docs(desktop-handoff): 확정·상태 변경 절 현행화 — 발행 현황·미발행·수학사 1-4·D1 완료 반영 / de7a735 docs(desktop-handoff): 다음 작업 목록 정리 — 해소된 1-13 도판·수학 1-3 항목 제거 / 4aac6fa docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
