@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-28T20:24+09:00`** — **[원고] 철학 3권 33화(라이프니츠) §6 「통각」 한 줄 설명 추가**: 「통각(統覺)이라는 말은 '아울러 깨닫는다'는 뜻으로, 겪고 있는 자신을 함께 알아차리는 일을 가리킨다.」 삽입(무진님 지시). 검증 `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**(E-basis 21,876), 02 기록. git llm-wiki `cb738b15` push. **다음 = 무진님 지시 대기.**
+  - [자동수집 · Git] 마지막 세션(2026-12-28T20:20+09:00) 이후:
+    · homepage master: HEAD fddd480 / origin fddd480 ·작업트리 변경 5 :: fddd480 진행 기록: 인계 갱신 (update-handover auto) / b125e86 진행 기록: 인계 갱신 (update-handover auto) / e796509 진행 기록: 인계 갱신 (update-handover auto) / 38b6307 진행 기록: 인계 갱신 (update-handover auto) / 5a75382 자동: 카드뉴스 갱신 (2026-12-28)
+    · llm-wiki master: HEAD cb738b15 / origin cb738b15 ·작업트리 변경 1 :: cb738b15 철학 3권 33화 라이프니츠 — 통각 한 줄 설명 추가 (무진님 지시) / cea8630c 철학 3권 33화 라이프니츠 — 「이런 작은 지각을 '작은 지각'이라고」를 「이것을 '작은 지각'이라고」로 (무진님 지시) / 8e6988dc 철학 3권 33화 라이프니츠 — 역경 표기·겹낫표·띄어쓰기·필연적 존재·인명 표기·고유명사 완화 (무진님 지시) / d65a48bc 철학 3권 33화 라이프니츠 — 『변신론』 「유일한 철학 책」을 「유일한 본격적인 철학 단행본」으로 완화 (무진님 지시) / 31acafd9 철학 3권 33화 라이프니츠 — 신정론 코너에 「본문에서 본 『변신론』과 같은 말」 보충 (무진님 지시) / 21e356f9 철학 3권 33화 라이프니츠 — 베를린 학술원 초대 원장 정정·표트
+    · harness  main: HEAD ccabe01 / origin ccabe01 :: ccabe01 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 941e7f1 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / b0eb1d7 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / beab14e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
+
 - 시각(ISO): **`2026-12-28T20:20+09:00`** — **[원고] 철학 3권 33화(라이프니츠) §6 문장 수정**: 「라이프니츠는 이런 작은 지각을 '작은 지각'이라고 불렀다.」 → 「라이프니츠는 이것을 '작은 지각'이라고 불렀다.」(무진님 지시). 검증 `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**(E-basis 21,818), 02 기록. git llm-wiki `cea8630c` push. **다음 = 무진님 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-28T05:59+09:00) 이후:
     · homepage master: HEAD b125e86 / origin b125e86 ·작업트리 변경 5 :: b125e86 진행 기록: 인계 갱신 (update-handover auto) / e796509 진행 기록: 인계 갱신 (update-handover auto) / 38b6307 진행 기록: 인계 갱신 (update-handover auto) / 5a75382 자동: 카드뉴스 갱신 (2026-12-28)
