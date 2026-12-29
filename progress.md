@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-29T21:46+09:00`** — **2026-12-29 발행분 humanizer 다듬기 — 철학 1~33화·심리 1~45화 78편 K6 번역투·과장 수식어 정리, 78/78 게이트 PASS, 재발행 없음(llm-wiki 7커밋 push)**
+  - [자동수집 · Git] 마지막 세션(2026-12-29T14:44+09:00) 이후:
+    · homepage master: HEAD e545226 / origin e545226 ·작업트리 변경 5 :: e545226 진행 기록: 인계 갱신 (update-handover auto) / 736a760 진행 기록: 인계 갱신 (update-handover auto) / dfa739e 자동: 카드뉴스 갱신 (2026-12-29)
+    · llm-wiki master: HEAD 3b6aa52f / origin 3b6aa52f ·작업트리 변경 1 :: 3b6aa52f docs: 2026-12-29 발행분 humanizer 다듬기 기록·HANDOVER 갱신 / 373d1d30 심리학사 4권 41~45화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS / ae90762b 심리학사 3권 30~40화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS (28·29화 동결 유지) / 1b875a4f 심리학사 2권 15~27화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 PASS (17화 동결 유지) / 7c417087 심리학사 1권 1~14화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 PASS / be577bbc 철학 3권 26~33화 — humanizer 다듬기(후보→
+    · harness  main: HEAD cf4b54b / origin cf4b54b :: cf4b54b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 8ccc06b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - 상세(자동): 콘텐츠 커밋 없음 — 인계 갱신만 수행 (session-closeout)
+
 - 시각(ISO): **`2026-12-29T14:44+09:00`** — **humanizer 스킬 설치·한국어 패턴(korean.md) 추가 · 철학 34화 판정층 적용(관용 문장 복원) · 미발행분 전수 humanizer 다듬기(철학 34~80 47편·심리 46~75 30편) — 전편 게이트 23/23 PASS**
   - [자동수집 · Git] 마지막 세션(2026-12-29T11:00+09:00) 이후:
     · homepage master: HEAD 736a760 / origin 736a760 ·작업트리 변경 5 :: 736a760 진행 기록: 인계 갱신 (update-handover auto) / dfa739e 자동: 카드뉴스 갱신 (2026-12-29)
