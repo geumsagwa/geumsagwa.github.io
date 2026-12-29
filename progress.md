@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-29T14:44+09:00`** — **humanizer 스킬 설치·한국어 패턴(korean.md) 추가 · 철학 34화 판정층 적용(관용 문장 복원) · 미발행분 전수 humanizer 다듬기(철학 34~80 47편·심리 46~75 30편) — 전편 게이트 23/23 PASS**
+  - [자동수집 · Git] 마지막 세션(2026-12-29T11:00+09:00) 이후:
+    · homepage master: HEAD 736a760 / origin 736a760 ·작업트리 변경 5 :: 736a760 진행 기록: 인계 갱신 (update-handover auto) / dfa739e 자동: 카드뉴스 갱신 (2026-12-29)
+    · llm-wiki master: HEAD dbff4d39 / origin dbff4d39 ·작업트리 변경 1 :: dbff4d39 철학 5권 53~61화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS / c6683e8c 철학 4권 40~52화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS / 0294995b 철학 3권 35~39화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS / d9eda421 humanizer 계획 범위 정정 — 철학사 미발행분은 34~80화(35~61 추가) / 0a398e00 심리학사 4·5·6권 46~75화(30편) — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS / cb11c243 철학 6권 67~80화 — humanizer 다듬기(후보→판정→적용), 전편 게이
+    · harness  main: HEAD 8ccc06b / origin 8ccc06b :: 8ccc06b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - 상세(자동): 콘텐츠 커밋 없음 — 인계 갱신만 수행 (session-closeout)
+
 - 시각(ISO): **`2026-12-29T11:00+09:00`** — **[원고·정리·발행] 철학 34화(로크) 수정 9건 · 전 화 각주 마커 중복 전수 정리 · 철학 14·33화 재발행(ids 71·90)**: ① **34화** — 오타 2(엠페이리아·시드넘이었다) · 『백과전서』 권수·연도(1751~1772 28권, 보유·색인 포함 1780년 35권) · 1689년 말 출간·1690년 표지 정합(§1·각주1·그림4) · 각주 [^3] 위키백과 언급 삭제 · 각주 마커 중복 정리([^2] 등 제거, 『백과전서』 [^36] 분리 → 36개) · 결말 두 문단 병합 · §8 오늘날 과학 말 보강 · 그림 7 파일명 정부론-표지로 변경(참조 3곳 갱신). ② **각주 마커 중복 전수 정리** — 철학 33·34·36화·2권 14화·4권 42화, 심리 6권 65~75화, 세계사 4권 103·105화 → 전편 게이트 **23/23 PASS** · 중복 마커 0. ③ **재발행** — 철학 14화(id=71)·33화(id=90) --update, essay.html **HTTP 200**. ④ **기타** — 5미러 동기·카드뉴스 12-29 HTTP 200 확인, F:/wiki/HANDOVER.md 12-29 최신화, 바탕 화면 Discord·.tmp.driveupload 제거. ⑤ **git** — llm-wiki 5d18636f→ae75b8e9 push. **다음 = 무진님 지시 대기.**
   - [자동수집 · Git] 마지막 세션(2026-12-28T21:08+09:00) 이후:
     · homepage master: HEAD dfa739e / origin dfa739e ·작업트리 변경 5 :: dfa739e 자동: 카드뉴스 갱신 (2026-12-29) / 0d14c38 진행 기록: 인계 갱신 (update-handover auto) / 4632fa7 철학사 33화(라이프니츠) 발행 매핑·카드 이미지 추가 — id 90 / 017cb0f 진행 기록: 인계 갱신 (update-handover auto) / ef09824 진행 기록: 인계 갱신 (update-handover auto) / 2bcd33c 진행 기록: 인계 갱신 (update-handover auto) / fddd480 진행 기록: 인계 갱신 (update-handover auto) / b125e86 진행 기록: 인계 갱신 (update-handover auto) / e796509 진행 기록: 인계 갱신 (update-handover au
@@ -75,14 +83,6 @@
     · homepage master: HEAD 5a75382 / origin 5a75382 ·작업트리 변경 5 :: 5a75382 자동: 카드뉴스 갱신 (2026-12-28) / 6e99f6a 진행 기록: 인계 갱신 (update-handover auto) / a428a2b 자동: 카드뉴스 갱신 (2026-12-27) / 082b72e 진행 기록: 인계 갱신 (update-handover auto) / dd69261 철학사 32화(스피노자) 발행 매핑·카드 이미지 추가 — id 89 / 84a1532 진행 기록: 인계 갱신 (update-handover auto) / 6e8d61c 철학사 31화(파스칼) 발행 매핑·카드 이미지 추가 — id 88
     · llm-wiki master: HEAD 21e356f9 / origin 21e356f9 ·작업트리 변경 1 :: 21e356f9 철학 3권 33화 라이프니츠 — 베를린 학술원 초대 원장 정정·표트르 만남 뒤 사망 시점 「몇 달 뒤」로 정정 (무진님 지시) / 5cc4c3b6 철학 3권 32화 스피노자 — 홈페이지 발행 기록(id=89) (무진님 지시) / 515ab471 철학 3권 32화 스피노자 — 현재 본문 기준 DAV 재검증 97/97 기록 (무진님 지시) / 01840e26 철학 3권 32화 스피노자 — 『신학 정치 논고』 익명 출판과 모순되는 문장 정정 (무진님 지시) / 77984584 철학 3권 32화 스피노자 — 『신학 정치 논고』 소개 문장 보완 (무진님 지시) / 635ffc9c 철학 3권 32화 스피노자 — 「약이 들었다」 문장을 「효과가 있었다」로 (무진님 지시) / 934bcaf3 철학 3권 3
     · harness  main: HEAD 61b454d / origin 61b454d :: 61b454d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 96efbe5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 203fedf docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-27T21:37+09:00`** — **[세션 마무리] 철학 3권 32화(스피노자) 편입·교정·발행(id=89) + 오늘자 카드뉴스(12-27) 발행**: ① 31화·32화 수정본 정식 편입(원본은 백업), 32화는 이름 설명·토라/탈무드 문단·『에티카』 풀이·근원→실체·관념→생각·그림5 캡션·그림6 겹침 수정·『신학 정치 논고』 모순 문장 정정. ② 검증 — 게이트 23/23 PASS(32화 E-basis 26,270)·도해 verify PASS·DAV 재검증 97/97. ③ 발행 — 32화 essay **id=89**(HTTP 200·카드 HTTP 200), homepage `dd69261`. ④ 브리핑 — 오늘자 카드뉴스 미발행 확인(세션 시작 시 publish-briefing.ps1 누락) → 즉시 실행, `2026-12-27.html` 생성·homepage `a428a2b` push·HTTP 200. ⑤ git — llm-wiki `5cc4c3b6` push. **다음 = 무진님 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-27T20:33+09:00) 이후:
-    · homepage master: HEAD a428a2b / origin a428a2b ·작업트리 변경 5 :: a428a2b 자동: 카드뉴스 갱신 (2026-12-27) / 082b72e 진행 기록: 인계 갱신 (update-handover auto) / dd69261 철학사 32화(스피노자) 발행 매핑·카드 이미지 추가 — id 89 / 84a1532 진행 기록: 인계 갱신 (update-handover auto) / 6e8d61c 철학사 31화(파스칼) 발행 매핑·카드 이미지 추가 — id 88
-    · llm-wiki master: HEAD 5cc4c3b6 / origin 5cc4c3b6 ·작업트리 변경 1 :: 5cc4c3b6 철학 3권 32화 스피노자 — 홈페이지 발행 기록(id=89) (무진님 지시) / 515ab471 철학 3권 32화 스피노자 — 현재 본문 기준 DAV 재검증 97/97 기록 (무진님 지시) / 01840e26 철학 3권 32화 스피노자 — 『신학 정치 논고』 익명 출판과 모순되는 문장 정정 (무진님 지시) / 77984584 철학 3권 32화 스피노자 — 『신학 정치 논고』 소개 문장 보완 (무진님 지시) / 635ffc9c 철학 3권 32화 스피노자 — 「약이 들었다」 문장을 「효과가 있었다」로 (무진님 지시) / 934bcaf3 철학 3권 32화 스피노자 — 그림 6 하단 문장 겹침 수정(레이아웃 조정) (무진님 지시) / 9c0c3678 철학 3권 32화 스피노자 — 그림 5 캡션 순
-    · harness  main: HEAD 96efbe5 / origin 96efbe5 :: 96efbe5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 203fedf docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
