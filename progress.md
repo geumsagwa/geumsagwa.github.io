@@ -6,6 +6,14 @@
 
 ## 마지막 갱신
 
+- 시각(ISO): **`2026-12-30T16:07+09:00`** — **세션 마무리 — 콘텐츠 작업 없음, 재발행 지시 취소. 인계 갱신·5미러 동기만 수행.**
+  - [자동수집 · Git] 마지막 세션(2026-12-29T21:46+09:00) 이후:
+    · homepage master: HEAD 947dec6 / origin 947dec6 ·작업트리 변경 5 :: 947dec6 자동: 카드뉴스 갱신 (2026-12-30) / a49dba6 진행 기록: 발행분 humanizer 수정 완료·재발행 대기 상태 반영 / 5277de9 진행 기록: 인계 갱신 (update-handover auto) / e545226 진행 기록: 인계 갱신 (update-handover auto) / 736a760 진행 기록: 인계 갱신 (update-handover auto) / dfa739e 자동: 카드뉴스 갱신 (2026-12-29)
+    · llm-wiki master: HEAD ad69d542 / origin ad69d542 ·작업트리 변경 1 :: ad69d542 docs(HANDOVER): 34화 「대륙」 한 줄 설명 추가 기록 / 3b6aa52f docs: 2026-12-29 발행분 humanizer 다듬기 기록·HANDOVER 갱신 / 373d1d30 심리학사 4권 41~45화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS / ae90762b 심리학사 3권 30~40화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 23/23 PASS (28·29화 동결 유지) / 1b875a4f 심리학사 2권 15~27화 — humanizer 다듬기(후보→판정→적용), 전편 게이트 PASS (17화 동결 유지) / 7c417087 심리학사 1권 1~14화 — humanizer 다듬기(후보→판정→적용), 전편 게이트
+    · harness  main: HEAD 2764ae0 / origin 2764ae0 :: 2764ae0 docs(desktop-handoff): 발행분 humanizer 수정 완료·재발행 대기 상태 반영 / 6a0a06c docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / cf4b54b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 8ccc06b docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
+    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
+  - 상세(자동): 콘텐츠 커밋 없음 — 인계 갱신만 수행 (session-closeout)
+
 - 시각(ISO): **`2026-12-29T21:46+09:00`** — **2026-12-29 발행분 humanizer 다듬기 — 철학 1~33화·심리 1~45화 78편 K6 번역투·과장 수식어 정리, 78/78 게이트 PASS, 재발행 없음(llm-wiki 7커밋 push)**
   - [자동수집 · Git] 마지막 세션(2026-12-29T14:44+09:00) 이후:
     · homepage master: HEAD e545226 / origin e545226 ·작업트리 변경 5 :: e545226 진행 기록: 인계 갱신 (update-handover auto) / 736a760 진행 기록: 인계 갱신 (update-handover auto) / dfa739e 자동: 카드뉴스 갱신 (2026-12-29)
@@ -83,14 +91,6 @@
     · homepage master: HEAD 38b6307 / origin 38b6307 ·작업트리 변경 5 :: 38b6307 진행 기록: 인계 갱신 (update-handover auto) / 5a75382 자동: 카드뉴스 갱신 (2026-12-28)
     · llm-wiki master: HEAD 31acafd9 / origin 31acafd9 ·작업트리 변경 1 :: 31acafd9 철학 3권 33화 라이프니츠 — 신정론 코너에 「본문에서 본 『변신론』과 같은 말」 보충 (무진님 지시) / 21e356f9 철학 3권 33화 라이프니츠 — 베를린 학술원 초대 원장 정정·표트르 만남 뒤 사망 시점 「몇 달 뒤」로 정정 (무진님 지시)
     · harness  main: HEAD beab14e / origin beab14e :: beab14e docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
-    · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
-  - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
-
-- 시각(ISO): **`2026-12-28T05:51+09:00`** — **[원고] 철학 3권 33화(라이프니츠) 지시 수정 2건**: ① §1 베를린 학술원 직함 — 「1700년에는 베를린 학술원의 외국 회원이 되었다」 → 「1700년에는 베를린 학술원을 세우는 일을 이끌어 초대 원장이 되었다. 같은 해 파리 과학아카데미의 외국 회원이 되기도 했다.」. ② §11 사망 시점 — 표트르 대제와의 만남(1716년)과 사망(1716년 11월 14일)이 같은 해이므로 「2년 뒤」 → 「몇 달 뒤」. ③ 검증 — `gate_common.py --eb-min 21240 --eb-max 21960` **23/23 PASS**(E-basis 21,803), 02 검토내용 기록. ④ git — llm-wiki `21e356f9` push. **다음 = 무진님 지시 대기.**
-  - [자동수집 · Git] 마지막 세션(2026-12-27T21:37+09:00) 이후:
-    · homepage master: HEAD 5a75382 / origin 5a75382 ·작업트리 변경 5 :: 5a75382 자동: 카드뉴스 갱신 (2026-12-28) / 6e99f6a 진행 기록: 인계 갱신 (update-handover auto) / a428a2b 자동: 카드뉴스 갱신 (2026-12-27) / 082b72e 진행 기록: 인계 갱신 (update-handover auto) / dd69261 철학사 32화(스피노자) 발행 매핑·카드 이미지 추가 — id 89 / 84a1532 진행 기록: 인계 갱신 (update-handover auto) / 6e8d61c 철학사 31화(파스칼) 발행 매핑·카드 이미지 추가 — id 88
-    · llm-wiki master: HEAD 21e356f9 / origin 21e356f9 ·작업트리 변경 1 :: 21e356f9 철학 3권 33화 라이프니츠 — 베를린 학술원 초대 원장 정정·표트르 만남 뒤 사망 시점 「몇 달 뒤」로 정정 (무진님 지시) / 5cc4c3b6 철학 3권 32화 스피노자 — 홈페이지 발행 기록(id=89) (무진님 지시) / 515ab471 철학 3권 32화 스피노자 — 현재 본문 기준 DAV 재검증 97/97 기록 (무진님 지시) / 01840e26 철학 3권 32화 스피노자 — 『신학 정치 논고』 익명 출판과 모순되는 문장 정정 (무진님 지시) / 77984584 철학 3권 32화 스피노자 — 『신학 정치 논고』 소개 문장 보완 (무진님 지시) / 635ffc9c 철학 3권 32화 스피노자 — 「약이 들었다」 문장을 「효과가 있었다」로 (무진님 지시) / 934bcaf3 철학 3권 3
-    · harness  main: HEAD 61b454d / origin 61b454d :: 61b454d docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 96efbe5 docs(desktop-handoff): 인계 갱신 동기 (update-handover auto) / 203fedf docs(desktop-handoff): 인계 갱신 동기 (update-handover auto)
     · openclaw main: HEAD c828a81 / origin c828a81 ·작업트리 변경 5 :: (커밋 없음)
   - [기재 영역] 이번 세션 요약/확정·상태/다음 작업 변경분을 위 원고 요약에. (선택) 이 아래에 상세 bullet 추가 가능
 
